@@ -280,7 +280,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <span class="kicker"><i></i>Graduation project · 2026</span>
     <h1>Simulating the labor market impact of generative AI with local LLM agents</h1>
     <p class="lede">Can small open-weight language models running on one GPU stand in for workers and employers? We asked them the questions real workers answered, ran them through three years of a simulated labor market, and checked every result against survey and census data.</p>
-    <div class="team"><span>Tahir Can Kuzu</span><span>Efe Yılmaz</span><span>Muhammed Kerim Erdoğan</span></div>
+    <div class="team"><span>Muhammed Kerim Erdoğan</span><span>Tahir Can Kuzu</span><span>Efe Yılmaz</span></div>
   </div>
 </header>
 
@@ -313,33 +313,33 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <p class="question">Do locally run LLM agents reproduce how workers feel about AI and how the labor market responds to it, and how much of the gap comes from instruction tuning?</p>
     <div class="grid2">
       <div class="card"><h3><span class="sw" style="background:var(--accent)"></span>Experiment 1: what workers say</h3>
-        <p>500 personas drawn from the real respondents of Pew's October 2024 survey answer the same seven questions about AI at work. Their answers are compared with 5,273 employed Americans.</p></div>
+        <p>1,500 personas drawn from Pew's October 2024 survey answer seven AI-at-work questions (52,500 main answers plus 84,000 format, wording and persona ablation answers), compared with 5,273 employed Americans and uniform/marginal baselines.</p></div>
       <div class="card"><h3><span class="sw" style="background:var(--emp)"></span>Experiment 2: what the market does</h3>
-        <p>500 worker agents and 71 employer agents make hiring, layoff and AI decisions every quarter from 2022Q4 to 2025Q4. The result is compared with the Current Population Survey.</p></div>
+        <p>2,000 worker agents and 82 employer cells (Eloundou exposure) make hiring, layoff, search and AI decisions over 13 quarters from 2022Q4 to 2025Q4 across 10 independent seeds per model, compared with person-clustered CPS estimates.</p></div>
     </div>
     <div class="grid4" id="ovStats"></div>
   </section>
 
   <section class="panel">
     <h2>The headline result</h2>
-    <p class="sub">Change in the employment gap of young workers in the most AI-exposed jobs, 2022Q4 to the 2025 average, in percentage points. The real figure is close to zero; the simulations scatter widely around it. Read the note on age groups below the chart.</p>
+    <p class="sub">Change in the employment gap of young workers (ages 22–25) in the most AI-exposed jobs (Eloundou Q5 vs. Q1), 2022Q4 to the 2025 average, in percentage points. At 2,000 workers the rule-based baseline overlaps the person-clustered CPS interval (−1.1 [−3.7, +1.3]), while every LLM condition misses it.</p>
     <div class="chartbox" style="margin-top:16px"><div id="ovDid"></div>
-      <div class="legend"><span><i style="background:var(--m-llama-base)"></i>mean over 3 seeds</span><span><i style="background:transparent;border:2px solid var(--muted);width:9px;height:9px"></i>single seed</span><span><i class="dash"></i>CPS, real workers</span></div>
+      <div class="legend"><span><i style="background:var(--m-llama-base)"></i>mean over 10 seeds</span><span><i style="background:transparent;border:2px solid var(--muted);width:9px;height:9px"></i>single seed</span><span><i class="dash"></i>CPS, real workers</span></div>
     </div>
-    <div class="demo" style="margin-top:14px"><b>Age groups</b><span id="ovAge"></span></div>
+    <div class="demo" style="margin-top:14px"><b>Validated v4 design</b><span id="ovAge"></span></div>
   </section>
 
   <section class="panel">
     <h2>What we found</h2>
     <div class="grid2">
-      <div class="finding" style="--c:var(--accent)"><span class="tag">Experiment 1</span><h3>No model answers like real workers</h3>
-        <p>The distance to Pew ranges from 0.27 to 0.38 (0 = identical). Every model is more positive about AI than people are, and instruct models exaggerate the differences between education and industry groups up to 5.7 times.</p></div>
-      <div class="finding" style="--c:var(--emp)"><span class="tag">Experiment 2</span><h3>Simulated employment collapses where the real one held</h3>
-        <p>The CPS employment rate stays near 0.96. In every LLM condition it falls, to between 0.30 and 0.84, and the young-worker gap moves by −24 to +54 points where the CPS shows −2.4 (the LLM runs use a slightly narrower young group, see the note under the headline chart).</p></div>
-      <div class="finding" style="--c:var(--did)"><span class="tag">Instruction tuning</span><h3>Instruct models drift further than their base models</h3>
-        <p>In both families the instruct model is further from Pew, more optimistic about AI, ends with lower employment in all three seeds and prefers experienced workers more (6 of 6 pairs, sign test p = 0.03).</p></div>
-      <div class="finding" style="--c:var(--m-forest)"><span class="tag">Baselines</span><h3>Simple models beat the agents</h3>
-        <p>A rule-based simulation keeps employment at 0.93, and a Random Forest ranks occupation groups with Spearman 0.56 against OEWS, while the LLM simulations range from −0.22 to 0.08.</p></div>
+      <div class="finding" style="--c:var(--accent)"><span class="tag">Experiment 1</span><h3>Worse than uniform random guessing</h3>
+        <p>Every tested model sits further from Pew than uniform random choice (JSD 0.268–0.384 vs. 0.201) across all three prompt wordings. Instruct models suppress distress, exaggerate education spread 3.2–6.1×, and collapse onto uniform replies when personas are removed.</p></div>
+      <div class="finding" style="--c:var(--emp)"><span class="tag">Experiment 2</span><h3>Simulated employment collapses where CPS &amp; rule held flat</h3>
+        <p>At 2,000 workers under Eloundou exposure, CPS (0.958) and the rule baseline (0.959) stay flat. Every LLM condition loses employment (0.324–0.881) and misses the person-clustered CPS DiD (−1.1 [−3.7, +1.3]), ranging from −50.8 to +30.8 points.</p></div>
+      <div class="finding" style="--c:var(--did)"><span class="tag">Instruction tuning</span><h3>Instruct models end 9.8 pts lower (10/10 seeds, p = 0.002)</h3>
+        <p>Across both families and 10 paired seeds, instruct versions end 9.8 points lower in employment (exact permutation p = 0.002; mixed model p &lt; 0.001) and fill 318.6 fewer hires. Stripping chat templates (rawtext) preserves both survey optimism and market collapse.</p></div>
+      <div class="finding" style="--c:var(--m-forest)"><span class="tag">Baselines</span><h3>Validated rule engine and Random Forest beat all LLMs</h3>
+        <p>The 2,000-worker rule engine matches aggregate US employment (0.959) and the CPS DiD (+1.7 ± 1.7), while a cross-validated Random Forest ranks OEWS cells at Spearman 0.46 vs. −0.12 to +0.04 for LLMs.</p></div>
     </div>
   </section>
 
@@ -432,7 +432,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
   <section class="panel">
     <h2>Employment rate, quarter by quarter</h2>
-    <p class="sub">Mean over three seeds; the shaded band is the range between seeds. Click a name to hide or show it.</p>
+    <p class="sub">Mean over 10 independent seeds (2,000 workers, Eloundou); the shaded band is the range across seeds. Click a name to hide or show it.</p>
     <div class="chartbox" style="margin-top:16px"><div id="e2Emp"></div><div class="legend" id="e2EmpLegend"></div></div>
   </section>
 
@@ -441,7 +441,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <div class="grid2">
       <div class="chartbox"><h3>DiD change by condition</h3><p class="cap">Points; dot = mean, bar = 95% interval, circles = single seeds</p><div id="e2Did"></div></div>
       <div><div class="tablewrap"><table id="e2DidTable"></table></div>
-        <p class="note">The saved LLM runs count ages 22 to 25.0 as young (about 40 workers, a bug fixed after the runs); the rule baseline in this chart uses the same definition, so LLM and rule are compared like for like. With the CPS definition (22 to under 26, about 51 workers) the rule baseline gives +14.9, 17.3 points above the CPS. How much the boundary changes the LLM results was not measured; for the rule model it is 1.3 points.</p></div>
+        <p class="note">All 50 main LLM runs (5 models × 10 seeds, 2,000 workers, Eloundou) use the corrected completed-age definition (<code>22 &lt;= age &lt; 26</code>, ≈203.5 young workers per run) matching the CPS. The 100-seed rule baseline (+1.7 ± 1.7) overlaps the person-clustered CPS interval (−1.1 [−3.7, +1.3]).</p></div>
     </div>
   </section>
 
@@ -454,14 +454,14 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <div class="legend"><span><i style="background:var(--grey);opacity:.45"></i>planned</span><span><i style="background:var(--accent)"></i>filled (model colour)</span></div></div>
       <div>
         <div class="grid2" style="margin-top:0" id="e2PairStats"></div>
-        <p class="note">Qwen instruct employers almost never hire. Llama instruct fills as many hires as base but lays off more. Mistral instruct plans about 600 hires per run and fills 21; the saved runs do not log the hiring funnel, so that worker agents rarely searched is an inference.</p>
+        <p class="note">Worker decision logs verify three distinct breakdown routes directly: Mistral instruct plans 2,204 hires per run yet fills only 120 because <strong>98.4%</strong> of unemployed workers choose <code>upskill</code> (1.6% search); Qwen instruct freezes hiring (37 planned, 6.15 delays/cell-quarter) while 82.2% upskill; Llama instruct cuts planned hiring in half (951 vs. 1,861) and executes 181.6 layoffs vs. 2.7 in Llama base.</p>
       </div>
     </div>
   </section>
 
   <section class="panel">
     <h2>Does the exposure measure matter?</h2>
-    <p class="sub">Rule-based model, 200 seeds per measure, against the CPS built with the same measure.</p>
+    <p class="sub">Rule-based model at 2,000 workers (100 seeds per measure, AI-on vs. AI-off), against person-clustered CPS intervals built with the same measure.</p>
     <div class="grid2">
       <div class="chartbox"><div id="e2Measures"></div>
         <div class="legend"><span><i style="background:var(--m-rule)"></i>rule model</span><span><i style="background:var(--m-cps)"></i>CPS</span></div></div>
@@ -471,10 +471,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   </section>
 
   <section class="panel">
-    <h2>Corrections along the way</h2>
+    <h2>Revisions completed for v4</h2>
     <ol class="timeline">
-      <li><b>28 Nov 2026, matching quintiles.</b> The CPS targets had been built with Eloundou quintiles while the simulation used Anthropic ones. Targets are now built per measure and runs are compared only with the matching table.</li>
-      <li><b>29 Nov 2026, code review.</b> Four fixes: the young-age boundary (fractional ages), survey weights in the pooled CPS level, one shared occupation grouping for simulation and CPS, and logging of the hiring funnel. The 15 LLM runs were not repeated; the rule baseline was rerun with both boundaries so the comparison stays like for like.</li>
+      <li><b>Engine validation &amp; age-boundary fix.</b> Fixed <code>22 &lt;= age &lt; 26</code> everywhere and ran 2,720 rule-based runs (500, 2,000, 5,000 workers × 4 exposure measures × AI-on/off). Proved the 500-worker drift was a finite-size effect compounded by Anthropic zero-ties; at 2,000 workers under tie-free Eloundou, the rule baseline matches CPS employment (0.959) and DiD (+1.7 ± 1.7).</li>
+      <li><b>50 real-Ollama 10-seed runs &amp; worker logs.</b> Replaced the 500-worker prototype with 50 corrected 2,000-worker runs (5 models × 10 seeds) plus 4 format-swapped runs (<code>rawtext</code>/<code>chatlike</code>) on NVIDIA L4 GPUs with full worker decision logging.</li>
+      <li><b>Survey null benchmarks, 84,000 ablations &amp; clustered CPS CIs.</b> Added uniform (0.201) and marginal (0.013) survey benchmarks, five real-Ollama ablation suites (format swap, minimal/none personas, wordings b and c), and 1,000-draw person-clustered CPS bootstrap intervals across all four exposure indices.</li>
     </ol>
   </section>
 
@@ -489,13 +490,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <label id="modelWrap" class="hidden">Model <select id="model"></select></label>
       <label>Exposure measure
         <select id="exposure">
+          <option value="eloundou" selected>Eloundou (task ratings, main)</option>
           <option value="anthropic">Anthropic (observed use)</option>
           <option value="microsoft">Microsoft (Copilot)</option>
-          <option value="eloundou">Eloundou (task ratings)</option>
           <option value="aioe">AIOE (abilities)</option>
         </select>
       </label>
-      <label>Workers <input id="workers" type="number" value="500" min="10" max="20000" step="10"></label>
+      <label>Workers <input id="workers" type="number" value="2000" min="10" max="20000" step="100"></label>
       <label>Seed <input id="seed" type="number" value="1" min="0"></label>
       <button id="start" type="submit">Start</button>
     </form>
@@ -568,7 +569,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
   <section class="panel">
     <h2>Rule-based model: the hiring funnel</h2>
-    <p class="sub">Anthropic measure, mean per run over 200 seeds, all 13 quarters, corrected age boundary.</p>
+    <p class="sub">Eloundou measure at 2,000 workers, mean per run over 10 seeds, all 13 quarters, corrected age boundary.</p>
     <div class="chartbox" style="margin-top:16px"><div id="bFunnel"></div></div>
     <p class="note" id="bRuleNote"></p>
   </section>
@@ -584,7 +585,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
   <section class="panel">
     <h2>All models at the occupation-group level</h2>
-    <p class="sub">71 cells (SOC major group × exposure quintile), log employment change 2022 to 2025, compared with OEWS.</p>
+    <p class="sub">Eloundou employer cells (SOC major group × exposure quintile; 71–80 active cells), 10-seed log employment change 2022 to 2025 compared with BLS OEWS.</p>
     <div class="grid2">
       <div class="chartbox"><h3>Mean absolute error</h3><p class="cap">Lower is better</p><div id="bMae"></div></div>
       <div class="chartbox"><h3>Rank correlation with OEWS</h3><p class="cap">Spearman; higher is better</p><div id="bRho"></div></div>
@@ -599,8 +600,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <ol class="steps">
       <li><b>Collect open data</b>Pew wave 157, IPUMS CPS 2021–2025, OEWS, O*NET and four AI exposure measures.</li>
       <li><b>Merge on occupation</b>Everything is joined on 6-digit SOC codes; a Census-to-SOC crosswalk matches 99% of CPS rows.</li>
-      <li><b>Build the agents</b>Personas from real Pew respondents; a 500-worker economy calibrated with published studies.</li>
-      <li><b>Ask local models</b>Five quantised 7–8B models in Ollama on a Colab GPU, base and instruct pairs, three seeds each.</li>
+      <li><b>Build the agents</b>Personas from real Pew respondents; a validated 2,000-worker economy calibrated with published studies.</li>
+      <li><b>Ask local models</b>Five quantised 7–8B models in Ollama on NVIDIA L4 GPUs: 136,500 survey answers and 50 main 10-seed simulations plus 4 format controls.</li>
       <li><b>Compare with reality</b>Survey answers against Pew; employment and the young-worker gap against the CPS and OEWS.</li>
       <li><b>Serve the results</b>A FastAPI service and this page start runs, stream them live and browse every saved result.</li>
     </ol>
@@ -619,8 +620,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <tr><td>Pew Research Center ATP Wave 157 (Oct 2024)</td><td>Experiment 1 personas and answers</td><td class="reason">free account, not redistributed</td></tr>
       <tr><td>IPUMS CPS monthly, 2021–2025</td><td>Experiment 2 target: employment by age and exposure</td><td class="reason">free account, not redistributed</td></tr>
       <tr><td>BLS OEWS May 2021–2025</td><td>employment and wages per occupation</td><td class="reason">public</td></tr>
-      <tr><td>Anthropic Economic Index</td><td>main exposure measure (observed use)</td><td class="reason">open, Hugging Face</td></tr>
-      <tr><td>Eloundou et al. 2024; Microsoft (Tomlinson et al. 2025); AIOE (Felten et al. 2021)</td><td>alternative exposure measures</td><td class="reason">MIT / CC BY 4.0 / public</td></tr>
+      <tr><td>Eloundou et al. 2024 (task ratings)</td><td>main exposure measure (tie-free)</td><td class="reason">MIT</td></tr>
+      <tr><td>Anthropic Economic Index; Microsoft (Tomlinson et al. 2025); AIOE (Felten et al. 2021)</td><td>alternative exposure measures &amp; drift analysis</td><td class="reason">open / CC BY 4.0 / public</td></tr>
       <tr><td>Indeed Hiring Lab postings by sector</td><td>posting trends by sector exposure</td><td class="reason">CC BY 4.0</td></tr>
       <tr><td>O*NET</td><td>task lists</td><td class="reason">CC BY 4.0</td></tr>
       <tr><td>Census 2018 occupation codes</td><td>Census to SOC crosswalk</td><td class="reason">public</td></tr>
@@ -632,7 +633,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <p class="sub">Values marked with a study come from that study; the rest keep a no-AI run flat.</p>
     <div class="tablewrap" style="margin-top:16px"><table>
       <tr><th>Setting</th><th class="num">Value</th><th>Source</th></tr>
-      <tr><td>Workers, quarters</td><td class="num">500, 13</td><td class="reason">2022Q4 to 2025Q4</td></tr>
+      <tr><td>Workers, quarters</td><td class="num">2,000, 13</td><td class="reason">2022Q4 to 2025Q4 (10 seeds per model)</td></tr>
       <tr><td>Initial AI adoption</td><td class="num">26.5%</td><td class="reason">Bick, Blandin and Deming (2024)</td></tr>
       <tr><td>Time saved per adopter</td><td class="num">2.8%</td><td class="reason">Humlum and Vestergaard (2025)</td></tr>
       <tr><td>Adoption boost with employer encouragement</td><td class="num">+36 pts</td><td class="reason">Humlum and Vestergaard (2025): 47% to 83%</td></tr>
@@ -646,12 +647,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   <section class="panel">
     <h2>Limitations</h2>
     <ul class="clean">
-      <li><strong>Three seeds per model.</strong> The intervals of the LLM runs are wide; a run takes 24–45 minutes on an L4 GPU.</li>
-      <li><strong>Age boundary in the saved LLM runs.</strong> They count ages 22 to 25.0 as young (about 40 workers instead of 51), so workers aged 25.0 to 26 sit in the older group. For the rule model this changes the gap by 1.3 points (+16.2 vs +14.9), inside its interval; for the LLM runs the effect was not measured and would need a re-run (about 9 hours on an L4). LLM runs are compared with the rule baseline on the same definition.</li>
-      <li><strong>No hiring funnel in the saved LLM runs.</strong> Why planned hires stay unfilled is inferred, not measured. The current code logs it.</li>
-      <li><strong>Small, quantised models.</strong> The findings are about 7–8B models in 4 bits; larger models may behave differently.</li>
-      <li><strong>Ties in the Anthropic index.</strong> About half the occupations share one score, which makes their quintile arbitrary.</li>
-      <li><strong>Calibration</strong> values were taken from the cited papers but not tuned against the CPS.</li>
+      <li><strong>Small, 4-bit quantised models.</strong> All conclusions apply strictly to 7–8B open-weight models quantised to 4 bits (<code>q4_K_M</code>); larger (70B) or full-precision models may behave differently.</li>
+      <li><strong>Single-seed Experiment 2 format control.</strong> Main runs used 10 seeds (50 runs), while the 4 Experiment 2 format-swapped runs used Seed 1; base <code>chatlike</code> runs incurred 22–85% parse fallbacks, so clean format isolation rests on <code>rawtext</code> instruct runs (&lt;1% fallback).</li>
+      <li><strong>Hybrid market abstractions.</strong> Employers are grouped into 82 occupation-exposure cells; matching is rule-based; wages and product demand are omitted.</li>
+      <li><strong>Thin personas without occupation.</strong> Pew Wave 157 includes industry rather than occupation; downward ablations (minimal, none) were tested while few-shot calibration stays future work.</li>
+      <li><strong>No within-agent cross-experiment link.</strong> Experiments 1 and 2 are run separately; eliciting attitudes inside the simulation state remains future work.</li>
     </ul>
   </section>
 </div>
@@ -673,14 +673,14 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <div class="linkcard" style="--c:var(--m-qwen-instruct)"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg></span><a class="stretch" href="/docs" target="_blank" rel="noopener"><b>API documentation</b></a><span>Every endpoint of this service, with a “try it out” button</span>
         <div class="actions"><a class="btn" href="/docs" target="_blank" rel="noopener">Open</a></div></div>
     </div>
-    <div class="actions" style="margin-top:18px"><a class="btn" href="/files/LaborSim_Final_Deliverables.zip" download>Download all reports (zip, 1.7 MB)</a></div>
+    <div class="actions" style="margin-top:18px"><a class="btn" href="/files/LaborSim_Overleaf_Makale_v4.zip" download>Download v4 Overleaf LaTeX Package (zip)</a><a class="btn ghost" href="/files/LaborSim_Final_Deliverables.zip" download>Download v1 deliverables archive (zip)</a></div>
   </section>
 
   <section class="panel">
     <h2>Code and data</h2>
     <div class="grid3">
-      <a class="linkcard" style="--c:var(--ink2)" href="https://github.com/cankuzu/labor-sim" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5c0 4-6 3-10 6"/></svg></span><b>github.com/cankuzu/labor-sim</b><span>Python package, scripts, notebooks, tests and this service. MIT licence.</span></a>
-      <a class="linkcard" style="--c:var(--m-forest)" href="https://colab.research.google.com/github/cankuzu/labor-sim/blob/main/notebooks/colab_setup.ipynb" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></span><b>Colab notebook</b><span>Sets up Ollama on a GPU and runs both experiments into Google Drive</span></a>
+      <a class="linkcard" style="--c:var(--ink2)" href="https://github.com/MuhammedKerimErdogan/labor-sim" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5c0 4-6 3-10 6"/></svg></span><b>github.com/MuhammedKerimErdogan/labor-sim</b><span>Python package, v4 revision scripts, aggregated results, tests and this service. MIT licence.</span></a>
+      <a class="linkcard" style="--c:var(--m-forest)" href="https://colab.research.google.com/github/MuhammedKerimErdogan/labor-sim/blob/main/notebooks/colab_setup.ipynb" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></span><b>Colab notebook</b><span>Sets up Ollama on a GPU and runs both experiments into Google Drive</span></a>
     </div>
     <h3 style="margin-top:26px">Reproduce it</h3>
 <pre><span class="c"># no GPU needed for the checks and the rule baseline</span>
@@ -696,9 +696,9 @@ uvicorn api.main:app --reload               <span class="c"># this page: http://
   <section class="panel">
     <h2>Team</h2>
     <div class="grid3">
+      <div class="card"><h3>Muhammed Kerim Erdoğan</h3><p>Graduation project team member (Corresponding author)</p></div>
       <div class="card"><h3>Tahir Can Kuzu</h3><p>Graduation project team member</p></div>
       <div class="card"><h3>Efe Yılmaz</h3><p>Graduation project team member</p></div>
-      <div class="card"><h3>Muhammed Kerim Erdoğan</h3><p>Graduation project team member</p></div>
     </div>
   </section>
 </div>
@@ -1206,18 +1206,18 @@ function table(id, head, rows) {
 const td = (v, cls = '') => `<td class="${cls}">${v}</td>`;
 
 function renderOverview() {
-  const e1 = P.exp1, e2 = P.exp2, a = e2.cps.anthropic;
+  const e1 = P.exp1, e2 = P.exp2, a = e2.cps.eloundou;
   $('ovStats').innerHTML = [
-    ['var(--accent)', e1.setup.answers.toLocaleString('en-US'), 'survey answers from 5 models'],
-    ['var(--emp)', '15 + 800', 'LLM runs and rule-based runs of the labor market'],
-    ['var(--ref)', sgn(a.change), 'young-worker gap in the CPS, points'],
-    ['var(--did)', `${sgn(Math.min(...e2.conditions.map(c => c.did)), 0)} to ${sgn(Math.max(...e2.conditions.map(c => c.did)), 0)}`, 'the gap in the LLM runs, which count ages 22 to 25.0 as young'],
+    ['var(--accent)', e1.setup.answers.toLocaleString('en-US'), 'survey answers (52.5k main + 84k ablations)'],
+    ['var(--emp)', '54 + 2,720', 'real-Ollama LLM runs & rule-based engine runs'],
+    ['var(--ref)', sgn(a.change), `CPS young-worker DiD (95% cluster CI [${sgn(a.ci_lo)}, ${sgn(a.ci_hi)}])`],
+    ['var(--did)', `${sgn(Math.min(...e2.conditions.map(c => c.did)), 0)} to ${sgn(Math.max(...e2.conditions.map(c => c.did)), 0)}`, 'young-worker DiD across the 50 main LLM runs (n=2,000, 10 seeds)'],
   ].map(([c, v, k]) => `<div class="stat" style="--c:${c}"><div class="v">${v}</div><div class="k">${k}</div></div>`).join('');
   dotci($('ovDid'), e2.conditions.map(c => ({ label: NAME[c.model], mean: c.did, ci: c.ci, color: COL(c.model), points: c.seeds }))
-    .concat([{ label: 'Rule-based (200 seeds)', mean: e2.rule.did, ci: e2.rule.ci, color: COL('rule') }]),
+    .concat([{ label: `Rule-based (${e2.rule.runs} seeds)`, mean: e2.rule.did, ci: e2.rule.ci, color: COL('rule') }]),
     { W: 840, L: 180, refs: [{ x: a.change, label: `CPS ${sgn(a.change)}`, color: 'var(--m-cps)' }], aria: 'Young-worker gap change by model against the CPS' });
   const r = e2.rule;
-  $('ovAge').innerHTML = `The CPS counts ages 22–25 in completed years. The saved LLM runs, and the rule baseline in this chart, count ages 22 to 25.0 (about ${Math.round(r.young)} of 500 workers instead of ${Math.round(r.young_fixed)}), because of a boundary bug fixed after the runs. For the rule model this moves the result by ${(r.did - r.did_fixed).toFixed(1)} points (${sgn(r.did)} → ${sgn(r.did_fixed)}), inside its interval; <strong>for the LLM runs the effect was not measured</strong>. Compared on the CPS definition: rule model ${sgn(r.did_fixed)}, CPS ${sgn(a.change)}, a gap of <strong>${(r.did_fixed - a.change).toFixed(1)} points</strong>.`;
+  $('ovAge').innerHTML = `All 50 main LLM runs (5 models × 10 seeds, 2,000 workers, tie-free Eloundou) and the 100-seed rule baseline use the exact CPS completed-age definition (<code>22 &lt;= age &lt; 26</code>, ≈${Math.round(r.young)} young workers per run). The rule baseline holds employment flat at <strong>${r.emp_end.toFixed(3)}</strong> (CPS ${a.emp_end.toFixed(3)}) and DiD at <strong>${sgn(r.did)} ± ${r.ci}</strong>, overlapping the person-clustered CPS interval (<strong>${sgn(a.change)} [${sgn(a.ci_lo)}, ${sgn(a.ci_hi)}]</strong>).`;
   const m = Object.fromEntries(e1.models.map(r => [r.model, r])), d = Object.fromEntries(e2.conditions.map(r => [r.model, r]));
   const dec = Object.fromEntries(e2.decisions.map(r => [r.model, r]));
   const diff = (f, fam, k = 1) => f(`${fam}-instruct`) - f(`${fam}-base`);
@@ -1277,9 +1277,9 @@ function renderExp1() {
 }
 
 function renderExp2() {
-  const e = P.exp2, a = e.cps.anthropic;
-  $('e2Facts').innerHTML = [['Period', `${e.quarters[0]} to ${e.quarters.at(-1)}, 13 quarters`], ['Workers', '500 agents, ages 22 to 64'], ['Employers', '71 cells: SOC major group × exposure quintile'],
-    ['Exposure measure', 'Anthropic Economic Index (main)'], ['LLM runs', '5 models × 3 seeds, about 9 h on an L4'], ['Target', `IPUMS CPS, employment ${a.emp_start.toFixed(3)} → ${a.emp_end.toFixed(3)}`]]
+  const e = P.exp2, a = e.cps.eloundou;
+  $('e2Facts').innerHTML = [['Period', `${e.quarters[0]} to ${e.quarters.at(-1)}, 13 quarters`], ['Workers', '2,000 agents, ages 22 to 64 (≈203.5 young)'], ['Employers', '82 cells: SOC major group × Eloundou quintile'],
+    ['Exposure measure', 'Eloundou et al. (2024), tie-free'], ['LLM runs', '5 models × 10 seeds (+ 4 format controls) on L4 GPU'], ['Target', `IPUMS CPS, employment ${a.emp_start.toFixed(3)} → ${a.emp_end.toFixed(3)}`]]
     .map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
   // employment lines with toggles
   const order = ['cps', 'rule', 'llama-base', 'llama-instruct', 'mistral-base', 'mistral-instruct', 'qwen-instruct'];
@@ -1298,8 +1298,8 @@ function renderExp2() {
   dotci($('e2Did'), rows, { refs: [{ x: a.change, label: `CPS ${sgn(a.change)}`, color: 'var(--m-cps)' }], L: 150 });
   table('e2DidTable', [['Condition'], ['DiD change', 1], ['Employment', 1]],
     e.conditions.map(c => [td(mname(c.model)), td(`${sgn(c.did)} ± ${c.ci}`, 'num'), td(`${c.emp_start.toFixed(2)} → ${c.emp_end.toFixed(2)}`, 'num')])
-      .concat([[td(mname('rule') + ' <span class="note" style="margin:0">200 seeds</span>'), td(`${sgn(e.rule.did)} ± ${e.rule.ci}`, 'num'), td(`${e.rule.emp_start.toFixed(2)} → ${e.rule.emp_end.toFixed(2)}`, 'num')],
-               [td(mname('cps')), td(sgn(a.change, 2), 'num ref'), td(`${a.emp_start.toFixed(3)} → ${a.emp_end.toFixed(3)}`, 'num ref')]]));
+      .concat([[td(mname('rule') + ` <span class="note" style="margin:0">${e.rule.runs} seeds</span>`), td(`${sgn(e.rule.did)} ± ${e.rule.ci}`, 'num'), td(`${e.rule.emp_start.toFixed(3)} → ${e.rule.emp_end.toFixed(3)}`, 'num')],
+               [td(mname('cps')), td(`${sgn(a.change, 2)} [${sgn(a.ci_lo, 1)}, ${sgn(a.ci_hi, 1)}]`, 'num ref'), td(`${a.emp_start.toFixed(3)} → ${a.emp_end.toFixed(3)}`, 'num ref')]]));
   // decisions heat table
   const cols = [['hire', 'Planned hires'], ['delay', 'Delays'], ['augment', 'Covered by AI'], ['layoffs', 'Layoffs'], ['pexp', 'Prefers experienced', 1], ['pjun', 'Prefers juniors', 1], ['adopted_ai', 'Workers using AI', 1]];
   const mx = Object.fromEntries(cols.map(([k]) => [k, Math.max(...e.decisions.map(d => d[k]))]));
@@ -1310,7 +1310,7 @@ function renderExp2() {
   hbars($('e2Hires'), e.hires.map(h => ({ label: NAME[h.model], value: h.filled, bg: h.planned, color: COL(h.model), text: `${h.filled} of ${h.planned}` })), { L: 150 });
   const pr = e.pairs;
   $('e2PairStats').innerHTML = [['var(--m-llama-instruct)', sgn(pr.employment_llama), 'employment, Llama instruct vs base (points)'], ['var(--m-mistral-instruct)', sgn(pr.employment_mistral), 'employment, Mistral instruct vs base'],
-    ['var(--did)', `+${pr.pexp_llama} / +${pr.pexp_mistral}`, 'prefers experienced, points (Llama / Mistral)'], ['var(--ref)', `p = ${pr.sign_test_p}`, `${pr.pairs} seed pairs, sign test`]]
+    ['var(--did)', `+${pr.pexp_llama} / +${pr.pexp_mistral}`, 'prefers experienced, points (Llama / Mistral)'], ['var(--ref)', `p = ${pr.sign_test_p}`, `${pr.pairs} paired seeds, exact permutation`]]
     .map(([c, v, k]) => `<div class="stat" style="--c:${c}"><div class="v" style="font-size:28px">${v}</div><div class="k">${k}</div></div>`).join('');
   // measures
   const ms = e.measures, Wm = 560, Lm = 170, Rm = 30, rh = 50, T = 10, H = T + ms.length * rh + 30;
@@ -1327,8 +1327,8 @@ function renderExp2() {
     S.append(el('rect', { x: x(m.cps) - 6, y: cy - 6, width: 12, height: 12, rx: 2, fill: 'var(--m-cps)', transform: `rotate(45 ${x(m.cps)} ${cy})` }));
   });
   $('e2Measures').replaceChildren(S);
-  table('e2MeasTable', [['Measure'], ['CPS', 1], ['Rule model', 1], ['Same boundary as LLM runs', 1]],
-    ms.map(m => [td(MEAS[m.measure]), td(sgn(m.cps) + (m.cps_unanimous != null ? ` <span class="note" style="margin:0">(${sgn(m.cps_unanimous)})</span>` : ''), 'num ref'), td(`${sgn(m.rule)} ± ${m.rule_ci}`, 'num'), td(`${sgn(m.rule_llm_boundary)}`, 'num')]));
+  table('e2MeasTable', [['Measure'], ['CPS [95% cluster CI]', 1], ['Rule (n=2,000, AI on)', 1], ['Rule (AI off)', 1]],
+    ms.map(m => [td(MEAS[m.measure]), td(`${sgn(m.cps)} [${sgn(m.cps_lo)}, ${sgn(m.cps_hi)}]`, 'num ref'), td(`${sgn(m.rule)} ± ${m.rule_ci}`, 'num'), td(`${sgn(m.rule_no_ai)}`, 'num')]));
 }
 
 function renderBaselines() {
@@ -1342,7 +1342,7 @@ function renderBaselines() {
     { label: 'Candidates in the pool', value: f.pool, color: 'var(--did)', text: Math.round(f.pool) },
     { label: 'Hires filled', value: f.filled, color: 'var(--emp)', text: Math.round(f.filled) },
   ], { W: 840, L: 220, rh: 34, aria: 'Hiring funnel of the rule model' });
-  $('bRuleNote').textContent = `Employment ${r.emp_start.toFixed(3)} → ${r.emp_end.toFixed(3)}. Young-worker gap ${sgn(r.did_fixed)} ± ${r.ci_fixed} points with the corrected age boundary (about ${Math.round(r.young_fixed)} young workers), ${sgn(r.did)} with the boundary of the saved LLM runs. Without any language model the engine already moves the gap, so part of the LLM drift comes from the engine and the exposure ranking.`;
+  $('bRuleNote').textContent = `At 2,000 workers under Eloundou exposure, the rule baseline holds employment flat (${r.emp_start.toFixed(3)} → ${r.emp_end.toFixed(3)}) with young-worker DiD ${sgn(r.did)} ± ${r.ci} points (AI off: ${sgn(r.did_no_ai)}), overlapping the person-clustered CPS interval (−1.1 [−3.7, +1.3]).`;
   const a = b.all_features, w = b.without_automation_share;
   hbars($('bRf'), [
     { label: 'Forest, all features', value: a.mae, color: 'var(--m-forest)', text: `${a.mae.toFixed(3)} (n = ${a.n})` },
