@@ -1,0 +1,11 @@
+model,condition,subgroup_var,spread_ratio,lo,hi
+llama-base,llama-base+none,education,1.833762530637598,1.453130025704276,3.2598822404305556
+llama-instruct,llama-instruct+none,education,0.8945476625838483,1.0395647075457997,2.385822464366529
+mistral-base,mistral-base+none,education,1.4603217647935276,1.3189956215156324,3.396829862725196
+mistral-instruct,mistral-instruct+none,education,0.0,0.0,0.0
+qwen-instruct,qwen-instruct+none,education,0.0,0.0,0.0
+llama-base,llama-base+none,occupation_group,1.1178872087493688,1.13893352662028,2.23961053245335
+llama-instruct,llama-instruct+none,occupation_group,1.3611014521108389,1.0208470015286177,2.1207446555777585
+mistral-base,mistral-base+none,occupation_group,1.0399470203124141,1.2763420642458603,2.274476204179958
+mistral-instruct,mistral-instruct+none,occupation_group,0.0,0.0,0.0
+qwen-instruct,qwen-instruct+none,occupation_group,0.0,0.0,0.0

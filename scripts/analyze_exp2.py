@@ -60,8 +60,10 @@ def load_runs(root: Path) -> pd.DataFrame:
             cells = pd.read_csv(c)
             if "valid" in cells and cells["valid"].notna().any():
                 row["employer_fallback"] = 1 - cells["valid"].dropna().astype(bool).mean()
-                row["hires_planned"] = cells["hire"].sum()
-                row["hires_filled"] = cells["filled"].sum()
+                if "hire" in cells:
+                    row["hires_planned"] = cells["hire"].sum()
+                if "filled" in cells:
+                    row["hires_filled"] = cells["filled"].sum()
         w = d / "worker_decisions.csv"
         if w.exists():
             wd = pd.read_csv(w)

@@ -1,0 +1,25 @@
+subgroup_value,pew_respondents,agent_personas,subgroup_var
+30-49,2403,200.0,age_group
+50-64,1710,141.0,age_group
+18-29,660,128.0,age_group
+65+,489,31.0,age_group
+Refused,21,,age_group
+College graduate/some post grad,1586,116.0,education
+Postgraduate,1361,102.0,education
+"Some college, no degree",970,102.0,education
+High school graduate,714,101.0,education
+Associate degree,542,63.0,education
+Less than high school,102,16.0,education
+Refused,8,,education
+Health care and social assistance,900,72.0,occupation_group
+Education,682,52.0,occupation_group
+"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",557,61.0,occupation_group
+"Professional, scientific, and technical services",535,52.0,occupation_group
+Retail and trade,464,52.0,occupation_group
+"Banking, finance, accounting, real estate, or insurance",439,41.0,occupation_group
+"Hospitality, service, arts, entertainment and recreation",426,53.0,occupation_group
+"Government, public administration or military",418,38.0,occupation_group
+Information/Technology,393,29.0,occupation_group
+Transportation,298,36.0,occupation_group
+Other,160,14.0,occupation_group
+Refused,11,,occupation_group

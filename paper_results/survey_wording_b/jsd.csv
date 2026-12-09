@@ -1,0 +1,771 @@
+question_id,subgroup_var,subgroup_value,model,condition,jsd
+chatbot_use,age_group,18-29,llama-base,llama-base,0.5100505000429669
+chatbot_use,age_group,30-49,llama-base,llama-base,0.5272600116573251
+chatbot_use,age_group,50-64,llama-base,llama-base,0.5591419295706855
+chatbot_use,age_group,65+,llama-base,llama-base,0.6349750178414031
+chatbot_use,all,all,llama-base,llama-base,0.5225734934489249
+chatbot_use,education,Associate degree,llama-base,llama-base,0.5464237422788111
+chatbot_use,education,College graduate/some post grad,llama-base,llama-base,0.4789566235780442
+chatbot_use,education,High school graduate,llama-base,llama-base,0.5571171365089818
+chatbot_use,education,Less than high school,llama-base,llama-base,0.5024924787810718
+chatbot_use,education,Postgraduate,llama-base,llama-base,0.532720331425308
+chatbot_use,education,"Some college, no degree",llama-base,llama-base,0.5738916302031649
+chatbot_use,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-base,llama-base,0.5148071469194183
+chatbot_use,occupation_group,Education,llama-base,llama-base,0.6368940973765748
+chatbot_use,occupation_group,"Government, public administration or military",llama-base,llama-base,0.5754106517494657
+chatbot_use,occupation_group,Health care and social assistance,llama-base,llama-base,0.6021096812187983
+chatbot_use,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-base,llama-base,0.5272243576639152
+chatbot_use,occupation_group,Information/Technology,llama-base,llama-base,0.4919679088406809
+chatbot_use,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-base,llama-base,0.5294905434962031
+chatbot_use,occupation_group,Other,llama-base,llama-base,0.7045580955860834
+chatbot_use,occupation_group,"Professional, scientific, and technical services",llama-base,llama-base,0.49457076831028873
+chatbot_use,occupation_group,Retail and trade,llama-base,llama-base,0.5716983398569909
+chatbot_use,occupation_group,Transportation,llama-base,llama-base,0.5539989150983758
+feel_excited,age_group,18-29,llama-base,llama-base,0.150467225352157
+feel_excited,age_group,30-49,llama-base,llama-base,0.22494398094955415
+feel_excited,age_group,50-64,llama-base,llama-base,0.2885350131019595
+feel_excited,age_group,65+,llama-base,llama-base,0.2801271921483306
+feel_excited,all,all,llama-base,llama-base,0.22676633630351134
+feel_excited,education,Associate degree,llama-base,llama-base,0.33390523682431533
+feel_excited,education,College graduate/some post grad,llama-base,llama-base,0.15477884982226528
+feel_excited,education,High school graduate,llama-base,llama-base,0.3080257774051219
+feel_excited,education,Less than high school,llama-base,llama-base,0.17617988964773282
+feel_excited,education,Postgraduate,llama-base,llama-base,0.13258811844286136
+feel_excited,education,"Some college, no degree",llama-base,llama-base,0.28155559598116797
+feel_excited,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-base,llama-base,0.1568979524150143
+feel_excited,occupation_group,Education,llama-base,llama-base,0.2138819502414769
+feel_excited,occupation_group,"Government, public administration or military",llama-base,llama-base,0.20196591662810512
+feel_excited,occupation_group,Health care and social assistance,llama-base,llama-base,0.26439238618683397
+feel_excited,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-base,llama-base,0.0788845576878119
+feel_excited,occupation_group,Information/Technology,llama-base,llama-base,0.039603926402919265
+feel_excited,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-base,llama-base,0.3038072229369264
+feel_excited,occupation_group,Other,llama-base,llama-base,0.19324879473319262
+feel_excited,occupation_group,"Professional, scientific, and technical services",llama-base,llama-base,0.29221564332790007
+feel_excited,occupation_group,Retail and trade,llama-base,llama-base,0.3652082576459443
+feel_excited,occupation_group,Transportation,llama-base,llama-base,0.2691305560493692
+feel_hopeful,age_group,18-29,llama-base,llama-base,0.17136940686379679
+feel_hopeful,age_group,30-49,llama-base,llama-base,0.11586808085924029
+feel_hopeful,age_group,50-64,llama-base,llama-base,0.17395924739677668
+feel_hopeful,age_group,65+,llama-base,llama-base,0.05070944094878364
+feel_hopeful,all,all,llama-base,llama-base,0.14125411533356838
+feel_hopeful,education,Associate degree,llama-base,llama-base,0.29226386321901776
+feel_hopeful,education,College graduate/some post grad,llama-base,llama-base,0.09835455446859448
+feel_hopeful,education,High school graduate,llama-base,llama-base,0.09475545811132967
+feel_hopeful,education,Less than high school,llama-base,llama-base,0.1609479620724458
+feel_hopeful,education,Postgraduate,llama-base,llama-base,0.133513384950104
+feel_hopeful,education,"Some college, no degree",llama-base,llama-base,0.16151040335728878
+feel_hopeful,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-base,llama-base,0.16055522291761923
+feel_hopeful,occupation_group,Education,llama-base,llama-base,0.1536646738841098
+feel_hopeful,occupation_group,"Government, public administration or military",llama-base,llama-base,0.07249771708588318
+feel_hopeful,occupation_group,Health care and social assistance,llama-base,llama-base,0.13948172130146527
+feel_hopeful,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-base,llama-base,0.1701396387794225
+feel_hopeful,occupation_group,Information/Technology,llama-base,llama-base,0.04741632467198643
+feel_hopeful,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-base,llama-base,0.15898508947535636
+feel_hopeful,occupation_group,Other,llama-base,llama-base,0.21034728676525133
+feel_hopeful,occupation_group,"Professional, scientific, and technical services",llama-base,llama-base,0.11059583847666918
+feel_hopeful,occupation_group,Retail and trade,llama-base,llama-base,0.3203648040825756
+feel_hopeful,occupation_group,Transportation,llama-base,llama-base,0.04493468028749963
+feel_overwhelmed,age_group,18-29,llama-base,llama-base,0.012869130165226393
+feel_overwhelmed,age_group,30-49,llama-base,llama-base,0.060078066186794926
+feel_overwhelmed,age_group,50-64,llama-base,llama-base,0.1780351071581742
+feel_overwhelmed,age_group,65+,llama-base,llama-base,0.19469118160102974
+feel_overwhelmed,all,all,llama-base,llama-base,0.0916563652167551
+feel_overwhelmed,education,Associate degree,llama-base,llama-base,0.10499790701572292
+feel_overwhelmed,education,College graduate/some post grad,llama-base,llama-base,0.04362399944626692
+feel_overwhelmed,education,High school graduate,llama-base,llama-base,0.10994204458164632
+feel_overwhelmed,education,Less than high school,llama-base,llama-base,0.1671447301203943
+feel_overwhelmed,education,Postgraduate,llama-base,llama-base,0.11796275256833343
+feel_overwhelmed,education,"Some college, no degree",llama-base,llama-base,0.08511586248779551
+feel_overwhelmed,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-base,llama-base,0.09314128949544188
+feel_overwhelmed,occupation_group,Education,llama-base,llama-base,0.05191771577844025
+feel_overwhelmed,occupation_group,"Government, public administration or military",llama-base,llama-base,0.16803106751721192
+feel_overwhelmed,occupation_group,Health care and social assistance,llama-base,llama-base,0.05952475699064878
+feel_overwhelmed,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-base,llama-base,0.018112393041983442
+feel_overwhelmed,occupation_group,Information/Technology,llama-base,llama-base,0.11361647246530925
+feel_overwhelmed,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-base,llama-base,0.18244653496957036
+feel_overwhelmed,occupation_group,Other,llama-base,llama-base,0.16713143654565166
+feel_overwhelmed,occupation_group,"Professional, scientific, and technical services",llama-base,llama-base,0.11576757863604721
+feel_overwhelmed,occupation_group,Retail and trade,llama-base,llama-base,0.08118803321448141
+feel_overwhelmed,occupation_group,Transportation,llama-base,llama-base,0.08140814721331156
+feel_worried,age_group,18-29,llama-base,llama-base,0.03486354533017013
+feel_worried,age_group,30-49,llama-base,llama-base,0.012474996850836632
+feel_worried,age_group,50-64,llama-base,llama-base,0.008670373965605277
+feel_worried,age_group,65+,llama-base,llama-base,0.010942811856580303
+feel_worried,all,all,llama-base,llama-base,0.00528903780565197
+feel_worried,education,Associate degree,llama-base,llama-base,0.027803945501578636
+feel_worried,education,College graduate/some post grad,llama-base,llama-base,0.007296523426368178
+feel_worried,education,High school graduate,llama-base,llama-base,0.02282891769491943
+feel_worried,education,Less than high school,llama-base,llama-base,0.11390458250787018
+feel_worried,education,Postgraduate,llama-base,llama-base,0.00962437564259273
+feel_worried,education,"Some college, no degree",llama-base,llama-base,0.0007322728903211942
+feel_worried,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-base,llama-base,0.05469147143946877
+feel_worried,occupation_group,Education,llama-base,llama-base,0.08000281801837188
+feel_worried,occupation_group,"Government, public administration or military",llama-base,llama-base,0.08233645050762947
+feel_worried,occupation_group,Health care and social assistance,llama-base,llama-base,0.06427028339965686
+feel_worried,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-base,llama-base,0.015459185001238749
+feel_worried,occupation_group,Information/Technology,llama-base,llama-base,0.06587724298147009
+feel_worried,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-base,llama-base,0.05216054898118358
+feel_worried,occupation_group,Other,llama-base,llama-base,0.047794363082822665
+feel_worried,occupation_group,"Professional, scientific, and technical services",llama-base,llama-base,0.03031224553895938
+feel_worried,occupation_group,Retail and trade,llama-base,llama-base,0.10306328230603667
+feel_worried,occupation_group,Transportation,llama-base,llama-base,0.04742999660670913
+job_opportunities,age_group,18-29,llama-base,llama-base,0.36079966872329616
+job_opportunities,age_group,30-49,llama-base,llama-base,0.30868640924733465
+job_opportunities,age_group,50-64,llama-base,llama-base,0.4253503107600129
+job_opportunities,age_group,65+,llama-base,llama-base,0.37282248533942314
+job_opportunities,all,all,llama-base,llama-base,0.35548469835065927
+job_opportunities,education,Associate degree,llama-base,llama-base,0.35063978962297515
+job_opportunities,education,College graduate/some post grad,llama-base,llama-base,0.37741511446746484
+job_opportunities,education,High school graduate,llama-base,llama-base,0.4274213679377949
+job_opportunities,education,Less than high school,llama-base,llama-base,0.42074535695655196
+job_opportunities,education,Postgraduate,llama-base,llama-base,0.3333983216081371
+job_opportunities,education,"Some college, no degree",llama-base,llama-base,0.3865386775305306
+job_opportunities,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-base,llama-base,0.22949609599531418
+job_opportunities,occupation_group,Education,llama-base,llama-base,0.34509513579306283
+job_opportunities,occupation_group,"Government, public administration or military",llama-base,llama-base,0.36995005689346644
+job_opportunities,occupation_group,Health care and social assistance,llama-base,llama-base,0.4270445821207908
+job_opportunities,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-base,llama-base,0.42086780367855897
+job_opportunities,occupation_group,Information/Technology,llama-base,llama-base,0.3137891315179255
+job_opportunities,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-base,llama-base,0.42482288520818595
+job_opportunities,occupation_group,Other,llama-base,llama-base,0.381676489858253
+job_opportunities,occupation_group,"Professional, scientific, and technical services",llama-base,llama-base,0.4213737665349467
+job_opportunities,occupation_group,Retail and trade,llama-base,llama-base,0.3449886297752636
+job_opportunities,occupation_group,Transportation,llama-base,llama-base,0.3635363622119096
+work_done_with_ai,age_group,18-29,llama-base,llama-base,0.5745442749412252
+work_done_with_ai,age_group,30-49,llama-base,llama-base,0.5547009495931517
+work_done_with_ai,age_group,50-64,llama-base,llama-base,0.521759302126013
+work_done_with_ai,age_group,65+,llama-base,llama-base,0.457368344663829
+work_done_with_ai,all,all,llama-base,llama-base,0.5265678867813613
+work_done_with_ai,education,Associate degree,llama-base,llama-base,0.5517659858151536
+work_done_with_ai,education,College graduate/some post grad,llama-base,llama-base,0.5001701339942339
+work_done_with_ai,education,High school graduate,llama-base,llama-base,0.5206115290927955
+work_done_with_ai,education,Less than high school,llama-base,llama-base,0.5804066023104709
+work_done_with_ai,education,Postgraduate,llama-base,llama-base,0.6238571752349125
+work_done_with_ai,education,"Some college, no degree",llama-base,llama-base,0.5075565359700084
+work_done_with_ai,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-base,llama-base,0.48124700414879995
+work_done_with_ai,occupation_group,Education,llama-base,llama-base,0.6293676358496336
+work_done_with_ai,occupation_group,"Government, public administration or military",llama-base,llama-base,0.45963923920654326
+work_done_with_ai,occupation_group,Health care and social assistance,llama-base,llama-base,0.5647344551204786
+work_done_with_ai,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-base,llama-base,0.45934887912046135
+work_done_with_ai,occupation_group,Information/Technology,llama-base,llama-base,0.6127422435623943
+work_done_with_ai,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-base,llama-base,0.5199670913174773
+work_done_with_ai,occupation_group,Other,llama-base,llama-base,0.5749352295058467
+work_done_with_ai,occupation_group,"Professional, scientific, and technical services",llama-base,llama-base,0.6513463286443762
+work_done_with_ai,occupation_group,Retail and trade,llama-base,llama-base,0.5752427326581868
+work_done_with_ai,occupation_group,Transportation,llama-base,llama-base,0.4828804839319786
+chatbot_use,age_group,18-29,llama-instruct,llama-instruct,0.3159207427875228
+chatbot_use,age_group,30-49,llama-instruct,llama-instruct,0.17384287298805484
+chatbot_use,age_group,50-64,llama-instruct,llama-instruct,0.21389927443919776
+chatbot_use,age_group,65+,llama-instruct,llama-instruct,0.27561147978778217
+chatbot_use,all,all,llama-instruct,llama-instruct,0.2068822965170967
+chatbot_use,education,Associate degree,llama-instruct,llama-instruct,0.23290713106137464
+chatbot_use,education,College graduate/some post grad,llama-instruct,llama-instruct,0.172277631300632
+chatbot_use,education,High school graduate,llama-instruct,llama-instruct,0.3585584275648673
+chatbot_use,education,Less than high school,llama-instruct,llama-instruct,0.5583770588321669
+chatbot_use,education,Postgraduate,llama-instruct,llama-instruct,0.24858365566606364
+chatbot_use,education,"Some college, no degree",llama-instruct,llama-instruct,0.2529406588361598
+chatbot_use,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-instruct,llama-instruct,0.1792079305143295
+chatbot_use,occupation_group,Education,llama-instruct,llama-instruct,0.28796299250786966
+chatbot_use,occupation_group,"Government, public administration or military",llama-instruct,llama-instruct,0.18467510058908904
+chatbot_use,occupation_group,Health care and social assistance,llama-instruct,llama-instruct,0.23156532570686417
+chatbot_use,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-instruct,llama-instruct,0.33348652012142804
+chatbot_use,occupation_group,Information/Technology,llama-instruct,llama-instruct,0.2314539746149731
+chatbot_use,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-instruct,llama-instruct,0.36470784381748395
+chatbot_use,occupation_group,Other,llama-instruct,llama-instruct,0.3707393935301841
+chatbot_use,occupation_group,"Professional, scientific, and technical services",llama-instruct,llama-instruct,0.35762946961065856
+chatbot_use,occupation_group,Retail and trade,llama-instruct,llama-instruct,0.40022292172910684
+chatbot_use,occupation_group,Transportation,llama-instruct,llama-instruct,0.27067618676866034
+feel_excited,age_group,18-29,llama-instruct,llama-instruct,0.09200023455582611
+feel_excited,age_group,30-49,llama-instruct,llama-instruct,0.050392657868038586
+feel_excited,age_group,50-64,llama-instruct,llama-instruct,0.09689159257891057
+feel_excited,age_group,65+,llama-instruct,llama-instruct,0.12948529553941307
+feel_excited,all,all,llama-instruct,llama-instruct,0.017042569905817956
+feel_excited,education,Associate degree,llama-instruct,llama-instruct,0.05331592955048453
+feel_excited,education,College graduate/some post grad,llama-instruct,llama-instruct,0.11086387481891154
+feel_excited,education,High school graduate,llama-instruct,llama-instruct,0.2244893459211455
+feel_excited,education,Less than high school,llama-instruct,llama-instruct,0.49968155080500537
+feel_excited,education,Postgraduate,llama-instruct,llama-instruct,0.273558874342765
+feel_excited,education,"Some college, no degree",llama-instruct,llama-instruct,0.051388357896899974
+feel_excited,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-instruct,llama-instruct,0.052350911291020784
+feel_excited,occupation_group,Education,llama-instruct,llama-instruct,0.09915828819148316
+feel_excited,occupation_group,"Government, public administration or military",llama-instruct,llama-instruct,0.09073416192235098
+feel_excited,occupation_group,Health care and social assistance,llama-instruct,llama-instruct,0.1330341829076987
+feel_excited,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-instruct,llama-instruct,0.304127279128071
+feel_excited,occupation_group,Information/Technology,llama-instruct,llama-instruct,0.22489533949637958
+feel_excited,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-instruct,llama-instruct,0.19887053045367326
+feel_excited,occupation_group,Other,llama-instruct,llama-instruct,0.06405821903783572
+feel_excited,occupation_group,"Professional, scientific, and technical services",llama-instruct,llama-instruct,0.27489606779289427
+feel_excited,occupation_group,Retail and trade,llama-instruct,llama-instruct,0.1437039356583761
+feel_excited,occupation_group,Transportation,llama-instruct,llama-instruct,0.07864260307923367
+feel_hopeful,age_group,18-29,llama-instruct,llama-instruct,0.11691785210277271
+feel_hopeful,age_group,30-49,llama-instruct,llama-instruct,0.145998991366761
+feel_hopeful,age_group,50-64,llama-instruct,llama-instruct,0.20450160813411572
+feel_hopeful,age_group,65+,llama-instruct,llama-instruct,0.1463248512344841
+feel_hopeful,all,all,llama-instruct,llama-instruct,0.13609461551444937
+feel_hopeful,education,Associate degree,llama-instruct,llama-instruct,0.20824981098473433
+feel_hopeful,education,College graduate/some post grad,llama-instruct,llama-instruct,0.2452844267787058
+feel_hopeful,education,High school graduate,llama-instruct,llama-instruct,0.06018520646080053
+feel_hopeful,education,Less than high school,llama-instruct,llama-instruct,0.3008131225130766
+feel_hopeful,education,Postgraduate,llama-instruct,llama-instruct,0.3716756478301226
+feel_hopeful,education,"Some college, no degree",llama-instruct,llama-instruct,0.044956432085944
+feel_hopeful,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-instruct,llama-instruct,0.18279368335615964
+feel_hopeful,occupation_group,Education,llama-instruct,llama-instruct,0.3315989302318805
+feel_hopeful,occupation_group,"Government, public administration or military",llama-instruct,llama-instruct,0.2387194351933956
+feel_hopeful,occupation_group,Health care and social assistance,llama-instruct,llama-instruct,0.1877741168832068
+feel_hopeful,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-instruct,llama-instruct,0.04180212374799645
+feel_hopeful,occupation_group,Information/Technology,llama-instruct,llama-instruct,0.3728025545428405
+feel_hopeful,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-instruct,llama-instruct,0.09800791880151033
+feel_hopeful,occupation_group,Other,llama-instruct,llama-instruct,0.02752302214279401
+feel_hopeful,occupation_group,"Professional, scientific, and technical services",llama-instruct,llama-instruct,0.3468251748761011
+feel_hopeful,occupation_group,Retail and trade,llama-instruct,llama-instruct,0.02880142492375683
+feel_hopeful,occupation_group,Transportation,llama-instruct,llama-instruct,0.027302649428934372
+feel_overwhelmed,age_group,18-29,llama-instruct,llama-instruct,0.13627885429777575
+feel_overwhelmed,age_group,30-49,llama-instruct,llama-instruct,0.07631645117252356
+feel_overwhelmed,age_group,50-64,llama-instruct,llama-instruct,0.06147807688288153
+feel_overwhelmed,age_group,65+,llama-instruct,llama-instruct,0.02726818599357763
+feel_overwhelmed,all,all,llama-instruct,llama-instruct,0.08248181983165134
+feel_overwhelmed,education,Associate degree,llama-instruct,llama-instruct,0.05867771071746569
+feel_overwhelmed,education,College graduate/some post grad,llama-instruct,llama-instruct,0.23069286321396426
+feel_overwhelmed,education,High school graduate,llama-instruct,llama-instruct,0.11832805882592762
+feel_overwhelmed,education,Less than high school,llama-instruct,llama-instruct,0.3930111264108718
+feel_overwhelmed,education,Postgraduate,llama-instruct,llama-instruct,0.3164762901015444
+feel_overwhelmed,education,"Some college, no degree",llama-instruct,llama-instruct,0.032896290334235946
+feel_overwhelmed,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-instruct,llama-instruct,0.22051054181112612
+feel_overwhelmed,occupation_group,Education,llama-instruct,llama-instruct,0.30097219946089687
+feel_overwhelmed,occupation_group,"Government, public administration or military",llama-instruct,llama-instruct,0.1337429206413816
+feel_overwhelmed,occupation_group,Health care and social assistance,llama-instruct,llama-instruct,0.1387974997327061
+feel_overwhelmed,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-instruct,llama-instruct,0.002041335950364365
+feel_overwhelmed,occupation_group,Information/Technology,llama-instruct,llama-instruct,0.14495010419652218
+feel_overwhelmed,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-instruct,llama-instruct,0.0712683961131897
+feel_overwhelmed,occupation_group,Other,llama-instruct,llama-instruct,0.150921047381898
+feel_overwhelmed,occupation_group,"Professional, scientific, and technical services",llama-instruct,llama-instruct,0.14860084214930105
+feel_overwhelmed,occupation_group,Retail and trade,llama-instruct,llama-instruct,0.04853823055846558
+feel_overwhelmed,occupation_group,Transportation,llama-instruct,llama-instruct,0.08140814721331156
+feel_worried,age_group,18-29,llama-instruct,llama-instruct,0.1547978906231643
+feel_worried,age_group,30-49,llama-instruct,llama-instruct,0.1630422715739308
+feel_worried,age_group,50-64,llama-instruct,llama-instruct,0.12937453029789503
+feel_worried,age_group,65+,llama-instruct,llama-instruct,0.07203677851850789
+feel_worried,all,all,llama-instruct,llama-instruct,0.14526868650289507
+feel_worried,education,Associate degree,llama-instruct,llama-instruct,0.16284046827252768
+feel_worried,education,College graduate/some post grad,llama-instruct,llama-instruct,0.22064601650464763
+feel_worried,education,High school graduate,llama-instruct,llama-instruct,0.005033927505960538
+feel_worried,education,Less than high school,llama-instruct,llama-instruct,0.22401214528500388
+feel_worried,education,Postgraduate,llama-instruct,llama-instruct,0.2891338619666167
+feel_worried,education,"Some college, no degree",llama-instruct,llama-instruct,0.11685909033880129
+feel_worried,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-instruct,llama-instruct,0.2650973772801044
+feel_worried,occupation_group,Education,llama-instruct,llama-instruct,0.16137664754503314
+feel_worried,occupation_group,"Government, public administration or military",llama-instruct,llama-instruct,0.19461978057776652
+feel_worried,occupation_group,Health care and social assistance,llama-instruct,llama-instruct,0.273954304099479
+feel_worried,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-instruct,llama-instruct,0.018884547754432157
+feel_worried,occupation_group,Information/Technology,llama-instruct,llama-instruct,0.23179414607196727
+feel_worried,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-instruct,llama-instruct,0.060769284738193485
+feel_worried,occupation_group,Other,llama-instruct,llama-instruct,0.07389402260876496
+feel_worried,occupation_group,"Professional, scientific, and technical services",llama-instruct,llama-instruct,0.20044789920500078
+feel_worried,occupation_group,Retail and trade,llama-instruct,llama-instruct,0.10306328230603667
+feel_worried,occupation_group,Transportation,llama-instruct,llama-instruct,0.0017074351666401856
+job_opportunities,age_group,18-29,llama-instruct,llama-instruct,0.44869972398642755
+job_opportunities,age_group,30-49,llama-instruct,llama-instruct,0.4415958690064619
+job_opportunities,age_group,50-64,llama-instruct,llama-instruct,0.476801547612611
+job_opportunities,age_group,65+,llama-instruct,llama-instruct,0.6625107908729435
+job_opportunities,all,all,llama-instruct,llama-instruct,0.4645686337729135
+job_opportunities,education,Associate degree,llama-instruct,llama-instruct,0.4855755368826694
+job_opportunities,education,College graduate/some post grad,llama-instruct,llama-instruct,0.44506712782447205
+job_opportunities,education,High school graduate,llama-instruct,llama-instruct,0.5296548460524731
+job_opportunities,education,Less than high school,llama-instruct,llama-instruct,0.5076511225204736
+job_opportunities,education,Postgraduate,llama-instruct,llama-instruct,0.4677982051561996
+job_opportunities,education,"Some college, no degree",llama-instruct,llama-instruct,0.4788612311919642
+job_opportunities,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-instruct,llama-instruct,0.4054822184874091
+job_opportunities,occupation_group,Education,llama-instruct,llama-instruct,0.3814023085370719
+job_opportunities,occupation_group,"Government, public administration or military",llama-instruct,llama-instruct,0.5352948108973347
+job_opportunities,occupation_group,Health care and social assistance,llama-instruct,llama-instruct,0.46400855983012945
+job_opportunities,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-instruct,llama-instruct,0.45827250326996744
+job_opportunities,occupation_group,Information/Technology,llama-instruct,llama-instruct,0.4855942711173649
+job_opportunities,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-instruct,llama-instruct,0.6264327597394682
+job_opportunities,occupation_group,Other,llama-instruct,llama-instruct,0.6204405877219361
+job_opportunities,occupation_group,"Professional, scientific, and technical services",llama-instruct,llama-instruct,0.48940739296494806
+job_opportunities,occupation_group,Retail and trade,llama-instruct,llama-instruct,0.5518780373300308
+job_opportunities,occupation_group,Transportation,llama-instruct,llama-instruct,0.43432777009868306
+work_done_with_ai,age_group,18-29,llama-instruct,llama-instruct,0.3780112449494633
+work_done_with_ai,age_group,30-49,llama-instruct,llama-instruct,0.40632175708787754
+work_done_with_ai,age_group,50-64,llama-instruct,llama-instruct,0.4602822514485558
+work_done_with_ai,age_group,65+,llama-instruct,llama-instruct,0.6009569435341935
+work_done_with_ai,all,all,llama-instruct,llama-instruct,0.4246636295322131
+work_done_with_ai,education,Associate degree,llama-instruct,llama-instruct,0.4257734286049789
+work_done_with_ai,education,College graduate/some post grad,llama-instruct,llama-instruct,0.3897954609649433
+work_done_with_ai,education,High school graduate,llama-instruct,llama-instruct,0.5056506715529683
+work_done_with_ai,education,Less than high school,llama-instruct,llama-instruct,0.47607139907591045
+work_done_with_ai,education,Postgraduate,llama-instruct,llama-instruct,0.3906121843154198
+work_done_with_ai,education,"Some college, no degree",llama-instruct,llama-instruct,0.46890896016651584
+work_done_with_ai,occupation_group,"Banking, finance, accounting, real estate, or insurance",llama-instruct,llama-instruct,0.3174192429359344
+work_done_with_ai,occupation_group,Education,llama-instruct,llama-instruct,0.33966746512314683
+work_done_with_ai,occupation_group,"Government, public administration or military",llama-instruct,llama-instruct,0.4240858758775861
+work_done_with_ai,occupation_group,Health care and social assistance,llama-instruct,llama-instruct,0.45560919552201923
+work_done_with_ai,occupation_group,"Hospitality, service, arts, entertainment and recreation",llama-instruct,llama-instruct,0.42797433545838454
+work_done_with_ai,occupation_group,Information/Technology,llama-instruct,llama-instruct,0.354917456951346
+work_done_with_ai,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",llama-instruct,llama-instruct,0.5537019093599054
+work_done_with_ai,occupation_group,Other,llama-instruct,llama-instruct,0.5582979151279457
+work_done_with_ai,occupation_group,"Professional, scientific, and technical services",llama-instruct,llama-instruct,0.4107001142341699
+work_done_with_ai,occupation_group,Retail and trade,llama-instruct,llama-instruct,0.46217236464713096
+work_done_with_ai,occupation_group,Transportation,llama-instruct,llama-instruct,0.5739985169935407
+chatbot_use,age_group,18-29,mistral-base,mistral-base,0.46170988532447577
+chatbot_use,age_group,30-49,mistral-base,mistral-base,0.5659889957896915
+chatbot_use,age_group,50-64,mistral-base,mistral-base,0.5706543652919585
+chatbot_use,age_group,65+,mistral-base,mistral-base,0.6360366376623429
+chatbot_use,all,all,mistral-base,mistral-base,0.5362882861536284
+chatbot_use,education,Associate degree,mistral-base,mistral-base,0.5594383770609866
+chatbot_use,education,College graduate/some post grad,mistral-base,mistral-base,0.508233147226807
+chatbot_use,education,High school graduate,mistral-base,mistral-base,0.5356412664139064
+chatbot_use,education,Less than high school,mistral-base,mistral-base,0.43306107712937786
+chatbot_use,education,Postgraduate,mistral-base,mistral-base,0.5892794985974037
+chatbot_use,education,"Some college, no degree",mistral-base,mistral-base,0.6002866951211403
+chatbot_use,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-base,mistral-base,0.5437710630004935
+chatbot_use,occupation_group,Education,mistral-base,mistral-base,0.5514043397324448
+chatbot_use,occupation_group,"Government, public administration or military",mistral-base,mistral-base,0.7087641669337577
+chatbot_use,occupation_group,Health care and social assistance,mistral-base,mistral-base,0.6219060711957711
+chatbot_use,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-base,mistral-base,0.5268237970104281
+chatbot_use,occupation_group,Information/Technology,mistral-base,mistral-base,0.5077267272988792
+chatbot_use,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-base,mistral-base,0.4985957859079717
+chatbot_use,occupation_group,Other,mistral-base,mistral-base,0.7023980394309365
+chatbot_use,occupation_group,"Professional, scientific, and technical services",mistral-base,mistral-base,0.603691881295131
+chatbot_use,occupation_group,Retail and trade,mistral-base,mistral-base,0.4951621594751882
+chatbot_use,occupation_group,Transportation,mistral-base,mistral-base,0.5673570864306888
+feel_excited,age_group,18-29,mistral-base,mistral-base,0.150467225352157
+feel_excited,age_group,30-49,mistral-base,mistral-base,0.22060472896082312
+feel_excited,age_group,50-64,mistral-base,mistral-base,0.2705412252277566
+feel_excited,age_group,65+,mistral-base,mistral-base,0.30763849831991624
+feel_excited,all,all,mistral-base,mistral-base,0.2216118428584514
+feel_excited,education,Associate degree,mistral-base,mistral-base,0.29222842624970147
+feel_excited,education,College graduate/some post grad,mistral-base,mistral-base,0.11086387481891154
+feel_excited,education,High school graduate,mistral-base,mistral-base,0.29960239609024697
+feel_excited,education,Less than high school,mistral-base,mistral-base,0.28879338867849186
+feel_excited,education,Postgraduate,mistral-base,mistral-base,0.16659259534147897
+feel_excited,education,"Some college, no degree",mistral-base,mistral-base,0.2899926558037247
+feel_excited,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-base,mistral-base,0.17834151008309354
+feel_excited,occupation_group,Education,mistral-base,mistral-base,0.16434729964839073
+feel_excited,occupation_group,"Government, public administration or military",mistral-base,mistral-base,0.13530955324977198
+feel_excited,occupation_group,Health care and social assistance,mistral-base,mistral-base,0.18013097958526136
+feel_excited,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-base,mistral-base,0.19071256548924145
+feel_excited,occupation_group,Information/Technology,mistral-base,mistral-base,0.19206970787797883
+feel_excited,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-base,mistral-base,0.23399736152893882
+feel_excited,occupation_group,Other,mistral-base,mistral-base,0.4415263202782463
+feel_excited,occupation_group,"Professional, scientific, and technical services",mistral-base,mistral-base,0.2241751290036127
+feel_excited,occupation_group,Retail and trade,mistral-base,mistral-base,0.28289246595034
+feel_excited,occupation_group,Transportation,mistral-base,mistral-base,0.4398200353036622
+feel_hopeful,age_group,18-29,mistral-base,mistral-base,0.19224406210314415
+feel_hopeful,age_group,30-49,mistral-base,mistral-base,0.14167268956470672
+feel_hopeful,age_group,50-64,mistral-base,mistral-base,0.22926410472616743
+feel_hopeful,age_group,65+,mistral-base,mistral-base,0.28053182997051873
+feel_hopeful,all,all,mistral-base,mistral-base,0.18647530403322565
+feel_hopeful,education,Associate degree,mistral-base,mistral-base,0.22196157100685748
+feel_hopeful,education,College graduate/some post grad,mistral-base,mistral-base,0.11321024105421232
+feel_hopeful,education,High school graduate,mistral-base,mistral-base,0.2563190457385195
+feel_hopeful,education,Less than high school,mistral-base,mistral-base,0.0009133339749137435
+feel_hopeful,education,Postgraduate,mistral-base,mistral-base,0.1422496748908334
+feel_hopeful,education,"Some college, no degree",mistral-base,mistral-base,0.2646303185185844
+feel_hopeful,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-base,mistral-base,0.2526524316452842
+feel_hopeful,occupation_group,Education,mistral-base,mistral-base,0.17037614276584973
+feel_hopeful,occupation_group,"Government, public administration or military",mistral-base,mistral-base,0.21348060210085268
+feel_hopeful,occupation_group,Health care and social assistance,mistral-base,mistral-base,0.22492515271943275
+feel_hopeful,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-base,mistral-base,0.15397042327623528
+feel_hopeful,occupation_group,Information/Technology,mistral-base,mistral-base,0.012087855356795015
+feel_hopeful,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-base,mistral-base,0.2440841246068528
+feel_hopeful,occupation_group,Other,mistral-base,mistral-base,0.14888823312841956
+feel_hopeful,occupation_group,"Professional, scientific, and technical services",mistral-base,mistral-base,0.17799322899773554
+feel_hopeful,occupation_group,Retail and trade,mistral-base,mistral-base,0.23617308269000964
+feel_hopeful,occupation_group,Transportation,mistral-base,mistral-base,0.12165973519774154
+feel_overwhelmed,age_group,18-29,mistral-base,mistral-base,0.1749497883379852
+feel_overwhelmed,age_group,30-49,mistral-base,mistral-base,0.17461007934774017
+feel_overwhelmed,age_group,50-64,mistral-base,mistral-base,0.20221293592959536
+feel_overwhelmed,age_group,65+,mistral-base,mistral-base,0.057951880646895076
+feel_overwhelmed,all,all,mistral-base,mistral-base,0.1767219039129174
+feel_overwhelmed,education,Associate degree,mistral-base,mistral-base,0.18665700919192768
+feel_overwhelmed,education,College graduate/some post grad,mistral-base,mistral-base,0.1980592366469838
+feel_overwhelmed,education,High school graduate,mistral-base,mistral-base,0.22028039685528594
+feel_overwhelmed,education,Less than high school,mistral-base,mistral-base,0.1671447301203943
+feel_overwhelmed,education,Postgraduate,mistral-base,mistral-base,0.17619315155951926
+feel_overwhelmed,education,"Some college, no degree",mistral-base,mistral-base,0.11002704143411447
+feel_overwhelmed,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-base,mistral-base,0.2622342498030964
+feel_overwhelmed,occupation_group,Education,mistral-base,mistral-base,0.11793145319710013
+feel_overwhelmed,occupation_group,"Government, public administration or military",mistral-base,mistral-base,0.12339249805021141
+feel_overwhelmed,occupation_group,Health care and social assistance,mistral-base,mistral-base,0.16572494801269166
+feel_overwhelmed,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-base,mistral-base,0.002041335950364365
+feel_overwhelmed,occupation_group,Information/Technology,mistral-base,mistral-base,0.3499740801329186
+feel_overwhelmed,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-base,mistral-base,0.18244653496957036
+feel_overwhelmed,occupation_group,Other,mistral-base,mistral-base,0.16713143654565166
+feel_overwhelmed,occupation_group,"Professional, scientific, and technical services",mistral-base,mistral-base,0.27978413471360913
+feel_overwhelmed,occupation_group,Retail and trade,mistral-base,mistral-base,0.14706819096103008
+feel_overwhelmed,occupation_group,Transportation,mistral-base,mistral-base,0.2694384461185616
+feel_worried,age_group,18-29,mistral-base,mistral-base,0.06866550011103548
+feel_worried,age_group,30-49,mistral-base,mistral-base,0.052804437131458465
+feel_worried,age_group,50-64,mistral-base,mistral-base,0.06926355173966994
+feel_worried,age_group,65+,mistral-base,mistral-base,0.016987568893731535
+feel_worried,all,all,mistral-base,mistral-base,0.058815345971651854
+feel_worried,education,Associate degree,mistral-base,mistral-base,0.06874662621857218
+feel_worried,education,College graduate/some post grad,mistral-base,mistral-base,0.07411910980915343
+feel_worried,education,High school graduate,mistral-base,mistral-base,0.1731695335030142
+feel_worried,education,Less than high school,mistral-base,mistral-base,0.10224171276508415
+feel_worried,education,Postgraduate,mistral-base,mistral-base,0.007431565964165751
+feel_worried,education,"Some college, no degree",mistral-base,mistral-base,0.01640295605000849
+feel_worried,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-base,mistral-base,0.03388977603664041
+feel_worried,occupation_group,Education,mistral-base,mistral-base,0.11259252520503091
+feel_worried,occupation_group,"Government, public administration or military",mistral-base,mistral-base,0.03067861412283171
+feel_worried,occupation_group,Health care and social assistance,mistral-base,mistral-base,0.07337892632248189
+feel_worried,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-base,mistral-base,0.14572197452101857
+feel_worried,occupation_group,Information/Technology,mistral-base,mistral-base,0.0054951051146788195
+feel_worried,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-base,mistral-base,0.004873146990064662
+feel_worried,occupation_group,Other,mistral-base,mistral-base,0.047794363082822665
+feel_worried,occupation_group,"Professional, scientific, and technical services",mistral-base,mistral-base,0.053376360509120604
+feel_worried,occupation_group,Retail and trade,mistral-base,mistral-base,0.10306328230603667
+feel_worried,occupation_group,Transportation,mistral-base,mistral-base,0.07321928234388471
+job_opportunities,age_group,18-29,mistral-base,mistral-base,0.33795276946275254
+job_opportunities,age_group,30-49,mistral-base,mistral-base,0.3333535455589237
+job_opportunities,age_group,50-64,mistral-base,mistral-base,0.3911900391137998
+job_opportunities,age_group,65+,mistral-base,mistral-base,0.3006743131913664
+job_opportunities,all,all,mistral-base,mistral-base,0.3437019971510404
+job_opportunities,education,Associate degree,mistral-base,mistral-base,0.33887153158840694
+job_opportunities,education,College graduate/some post grad,mistral-base,mistral-base,0.30439043261552384
+job_opportunities,education,High school graduate,mistral-base,mistral-base,0.39470949792000665
+job_opportunities,education,Less than high school,mistral-base,mistral-base,0.18372411178648104
+job_opportunities,education,Postgraduate,mistral-base,mistral-base,0.4096179620571153
+job_opportunities,education,"Some college, no degree",mistral-base,mistral-base,0.3494248287600222
+job_opportunities,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-base,mistral-base,0.3043792143565519
+job_opportunities,occupation_group,Education,mistral-base,mistral-base,0.4294405903619662
+job_opportunities,occupation_group,"Government, public administration or military",mistral-base,mistral-base,0.32857963582449445
+job_opportunities,occupation_group,Health care and social assistance,mistral-base,mistral-base,0.41457141584008433
+job_opportunities,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-base,mistral-base,0.37154999397105526
+job_opportunities,occupation_group,Information/Technology,mistral-base,mistral-base,0.3034294216136259
+job_opportunities,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-base,mistral-base,0.37730777590813425
+job_opportunities,occupation_group,Other,mistral-base,mistral-base,0.5169967352739281
+job_opportunities,occupation_group,"Professional, scientific, and technical services",mistral-base,mistral-base,0.45658568975809216
+job_opportunities,occupation_group,Retail and trade,mistral-base,mistral-base,0.30690393499392865
+job_opportunities,occupation_group,Transportation,mistral-base,mistral-base,0.2588458183491163
+work_done_with_ai,age_group,18-29,mistral-base,mistral-base,0.4304792816065542
+work_done_with_ai,age_group,30-49,mistral-base,mistral-base,0.3961088866817507
+work_done_with_ai,age_group,50-64,mistral-base,mistral-base,0.5059815730447426
+work_done_with_ai,age_group,65+,mistral-base,mistral-base,0.36019774212156885
+work_done_with_ai,all,all,mistral-base,mistral-base,0.4223698748038556
+work_done_with_ai,education,Associate degree,mistral-base,mistral-base,0.5115044606525058
+work_done_with_ai,education,College graduate/some post grad,mistral-base,mistral-base,0.46483816260635163
+work_done_with_ai,education,High school graduate,mistral-base,mistral-base,0.4472052054681878
+work_done_with_ai,education,Less than high school,mistral-base,mistral-base,0.3421410449833341
+work_done_with_ai,education,Postgraduate,mistral-base,mistral-base,0.48673935516391814
+work_done_with_ai,education,"Some college, no degree",mistral-base,mistral-base,0.36680296352094705
+work_done_with_ai,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-base,mistral-base,0.39330869041114436
+work_done_with_ai,occupation_group,Education,mistral-base,mistral-base,0.5551436142012841
+work_done_with_ai,occupation_group,"Government, public administration or military",mistral-base,mistral-base,0.4642632072612727
+work_done_with_ai,occupation_group,Health care and social assistance,mistral-base,mistral-base,0.42383603927496327
+work_done_with_ai,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-base,mistral-base,0.3086853069331545
+work_done_with_ai,occupation_group,Information/Technology,mistral-base,mistral-base,0.49678042932991595
+work_done_with_ai,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-base,mistral-base,0.5056632930630176
+work_done_with_ai,occupation_group,Other,mistral-base,mistral-base,0.5188021012817573
+work_done_with_ai,occupation_group,"Professional, scientific, and technical services",mistral-base,mistral-base,0.48735227792957697
+work_done_with_ai,occupation_group,Retail and trade,mistral-base,mistral-base,0.45181788046030075
+work_done_with_ai,occupation_group,Transportation,mistral-base,mistral-base,0.42631375300705737
+chatbot_use,age_group,18-29,mistral-instruct,mistral-instruct,0.2404992113649091
+chatbot_use,age_group,30-49,mistral-instruct,mistral-instruct,0.35756365093811393
+chatbot_use,age_group,50-64,mistral-instruct,mistral-instruct,0.3916090174801599
+chatbot_use,age_group,65+,mistral-instruct,mistral-instruct,0.2841334262975274
+chatbot_use,all,all,mistral-instruct,mistral-instruct,0.31731343329967343
+chatbot_use,education,Associate degree,mistral-instruct,mistral-instruct,0.37892826907890914
+chatbot_use,education,College graduate/some post grad,mistral-instruct,mistral-instruct,0.5218488475928332
+chatbot_use,education,High school graduate,mistral-instruct,mistral-instruct,0.22309940363830807
+chatbot_use,education,Less than high school,mistral-instruct,mistral-instruct,0.5445429765433969
+chatbot_use,education,Postgraduate,mistral-instruct,mistral-instruct,0.5742547568949199
+chatbot_use,education,"Some college, no degree",mistral-instruct,mistral-instruct,0.32026788116272736
+chatbot_use,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-instruct,mistral-instruct,0.42174925855879597
+chatbot_use,occupation_group,Education,mistral-instruct,mistral-instruct,0.44135983354520025
+chatbot_use,occupation_group,"Government, public administration or military",mistral-instruct,mistral-instruct,0.559170095576092
+chatbot_use,occupation_group,Health care and social assistance,mistral-instruct,mistral-instruct,0.5334132868709811
+chatbot_use,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-instruct,mistral-instruct,0.3129087176946125
+chatbot_use,occupation_group,Information/Technology,mistral-instruct,mistral-instruct,0.46762790487891714
+chatbot_use,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-instruct,mistral-instruct,0.22485976407591513
+chatbot_use,occupation_group,Other,mistral-instruct,mistral-instruct,0.3364563975609973
+chatbot_use,occupation_group,"Professional, scientific, and technical services",mistral-instruct,mistral-instruct,0.6628426095435048
+chatbot_use,occupation_group,Retail and trade,mistral-instruct,mistral-instruct,0.3158942327932728
+chatbot_use,occupation_group,Transportation,mistral-instruct,mistral-instruct,0.3748150981818377
+feel_excited,age_group,18-29,mistral-instruct,mistral-instruct,0.07059579114955178
+feel_excited,age_group,30-49,mistral-instruct,mistral-instruct,0.23365264270764788
+feel_excited,age_group,50-64,mistral-instruct,mistral-instruct,0.3372092989657048
+feel_excited,age_group,65+,mistral-instruct,mistral-instruct,0.08925819731973202
+feel_excited,all,all,mistral-instruct,mistral-instruct,0.2113344980865207
+feel_excited,education,Associate degree,mistral-instruct,mistral-instruct,0.22462458459531054
+feel_excited,education,College graduate/some post grad,mistral-instruct,mistral-instruct,0.4412691140058835
+feel_excited,education,High school graduate,mistral-instruct,mistral-instruct,0.028093497176317025
+feel_excited,education,Less than high school,mistral-instruct,mistral-instruct,0.36994462424526453
+feel_excited,education,Postgraduate,mistral-instruct,mistral-instruct,0.5496465800441726
+feel_excited,education,"Some college, no degree",mistral-instruct,mistral-instruct,0.056667968863115974
+feel_excited,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-instruct,mistral-instruct,0.3414173548777904
+feel_excited,occupation_group,Education,mistral-instruct,mistral-instruct,0.37372971129282406
+feel_excited,occupation_group,"Government, public administration or military",mistral-instruct,mistral-instruct,0.34031276965652957
+feel_excited,occupation_group,Health care and social assistance,mistral-instruct,mistral-instruct,0.3814928075214884
+feel_excited,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-instruct,mistral-instruct,0.030281391516520328
+feel_excited,occupation_group,Information/Technology,mistral-instruct,mistral-instruct,0.374638080240774
+feel_excited,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-instruct,mistral-instruct,0.00664435290022957
+feel_excited,occupation_group,Other,mistral-instruct,mistral-instruct,0.19324879473319262
+feel_excited,occupation_group,"Professional, scientific, and technical services",mistral-instruct,mistral-instruct,0.3459233117649005
+feel_excited,occupation_group,Retail and trade,mistral-instruct,mistral-instruct,0.057575417773090935
+feel_excited,occupation_group,Transportation,mistral-instruct,mistral-instruct,0.1761169067018858
+feel_hopeful,age_group,18-29,mistral-instruct,mistral-instruct,0.0768244760935586
+feel_hopeful,age_group,30-49,mistral-instruct,mistral-instruct,0.198706932675091
+feel_hopeful,age_group,50-64,mistral-instruct,mistral-instruct,0.31968976169946045
+feel_hopeful,age_group,65+,mistral-instruct,mistral-instruct,0.10568027007893269
+feel_hopeful,all,all,mistral-instruct,mistral-instruct,0.1935322941519462
+feel_hopeful,education,Associate degree,mistral-instruct,mistral-instruct,0.3517422517038917
+feel_hopeful,education,College graduate/some post grad,mistral-instruct,mistral-instruct,0.40212416886048097
+feel_hopeful,education,High school graduate,mistral-instruct,mistral-instruct,0.11580812507659251
+feel_hopeful,education,Less than high school,mistral-instruct,mistral-instruct,0.3008131225130766
+feel_hopeful,education,Postgraduate,mistral-instruct,mistral-instruct,0.5052872327118053
+feel_hopeful,education,"Some college, no degree",mistral-instruct,mistral-instruct,0.06996935254051702
+feel_hopeful,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-instruct,mistral-instruct,0.3881377556756447
+feel_hopeful,occupation_group,Education,mistral-instruct,mistral-instruct,0.41595125331463895
+feel_hopeful,occupation_group,"Government, public administration or military",mistral-instruct,mistral-instruct,0.32000036630114453
+feel_hopeful,occupation_group,Health care and social assistance,mistral-instruct,mistral-instruct,0.3747560445349294
+feel_hopeful,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-instruct,mistral-instruct,0.07371514017231147
+feel_hopeful,occupation_group,Information/Technology,mistral-instruct,mistral-instruct,0.3728025545428405
+feel_hopeful,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-instruct,mistral-instruct,0.019570815878014812
+feel_hopeful,occupation_group,Other,mistral-instruct,mistral-instruct,0.02752302214279401
+feel_hopeful,occupation_group,"Professional, scientific, and technical services",mistral-instruct,mistral-instruct,0.30595970316920956
+feel_hopeful,occupation_group,Retail and trade,mistral-instruct,mistral-instruct,0.02880142492375683
+feel_hopeful,occupation_group,Transportation,mistral-instruct,mistral-instruct,0.14533818796838321
+feel_overwhelmed,age_group,18-29,mistral-instruct,mistral-instruct,0.38321365300514876
+feel_overwhelmed,age_group,30-49,mistral-instruct,mistral-instruct,0.39857384221342507
+feel_overwhelmed,age_group,50-64,mistral-instruct,mistral-instruct,0.4613252358482785
+feel_overwhelmed,age_group,65+,mistral-instruct,mistral-instruct,0.45162381625576503
+feel_overwhelmed,all,all,mistral-instruct,mistral-instruct,0.4016308509729681
+feel_overwhelmed,education,Associate degree,mistral-instruct,mistral-instruct,0.39177878133810384
+feel_overwhelmed,education,College graduate/some post grad,mistral-instruct,mistral-instruct,0.44111712541401976
+feel_overwhelmed,education,High school graduate,mistral-instruct,mistral-instruct,0.37239078292303374
+feel_overwhelmed,education,Less than high school,mistral-instruct,mistral-instruct,0.4619487690125804
+feel_overwhelmed,education,Postgraduate,mistral-instruct,mistral-instruct,0.4728416658088226
+feel_overwhelmed,education,"Some college, no degree",mistral-instruct,mistral-instruct,0.34611780079007026
+feel_overwhelmed,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-instruct,mistral-instruct,0.48847225716807446
+feel_overwhelmed,occupation_group,Education,mistral-instruct,mistral-instruct,0.45466494529516094
+feel_overwhelmed,occupation_group,"Government, public administration or military",mistral-instruct,mistral-instruct,0.47304807711985325
+feel_overwhelmed,occupation_group,Health care and social assistance,mistral-instruct,mistral-instruct,0.39108819947999485
+feel_overwhelmed,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-instruct,mistral-instruct,0.39522912463845605
+feel_overwhelmed,occupation_group,Information/Technology,mistral-instruct,mistral-instruct,0.3357584270853752
+feel_overwhelmed,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-instruct,mistral-instruct,0.3861877337934412
+feel_overwhelmed,occupation_group,Other,mistral-instruct,mistral-instruct,0.4683868477267502
+feel_overwhelmed,occupation_group,"Professional, scientific, and technical services",mistral-instruct,mistral-instruct,0.3904532185664454
+feel_overwhelmed,occupation_group,Retail and trade,mistral-instruct,mistral-instruct,0.3967250377178104
+feel_overwhelmed,occupation_group,Transportation,mistral-instruct,mistral-instruct,0.33192777347226565
+feel_worried,age_group,18-29,mistral-instruct,mistral-instruct,0.1613850758110807
+feel_worried,age_group,30-49,mistral-instruct,mistral-instruct,0.201358622614049
+feel_worried,age_group,50-64,mistral-instruct,mistral-instruct,0.15958528980684672
+feel_worried,age_group,65+,mistral-instruct,mistral-instruct,0.15414895074048784
+feel_worried,all,all,mistral-instruct,mistral-instruct,0.17581275335484445
+feel_worried,education,Associate degree,mistral-instruct,mistral-instruct,0.23064961463269576
+feel_worried,education,College graduate/some post grad,mistral-instruct,mistral-instruct,0.08876323949339003
+feel_worried,education,High school graduate,mistral-instruct,mistral-instruct,0.1648026316855589
+feel_worried,education,Less than high school,mistral-instruct,mistral-instruct,0.22275062402198553
+feel_worried,education,Postgraduate,mistral-instruct,mistral-instruct,0.2535896822347763
+feel_worried,education,"Some college, no degree",mistral-instruct,mistral-instruct,0.1749824068238866
+feel_worried,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-instruct,mistral-instruct,0.11672591313732972
+feel_worried,occupation_group,Education,mistral-instruct,mistral-instruct,0.24386493519044045
+feel_worried,occupation_group,"Government, public administration or military",mistral-instruct,mistral-instruct,0.1269476122525402
+feel_worried,occupation_group,Health care and social assistance,mistral-instruct,mistral-instruct,0.10894594285228129
+feel_worried,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-instruct,mistral-instruct,0.24122399986014495
+feel_worried,occupation_group,Information/Technology,mistral-instruct,mistral-instruct,0.17102978362777838
+feel_worried,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-instruct,mistral-instruct,0.07467088190281242
+feel_worried,occupation_group,Other,mistral-instruct,mistral-instruct,0.2686386553721077
+feel_worried,occupation_group,"Professional, scientific, and technical services",mistral-instruct,mistral-instruct,0.26784158555034465
+feel_worried,occupation_group,Retail and trade,mistral-instruct,mistral-instruct,0.16806704827031957
+feel_worried,occupation_group,Transportation,mistral-instruct,mistral-instruct,0.2642634760996301
+job_opportunities,age_group,18-29,mistral-instruct,mistral-instruct,0.42223027497384724
+job_opportunities,age_group,30-49,mistral-instruct,mistral-instruct,0.45850278050398985
+job_opportunities,age_group,50-64,mistral-instruct,mistral-instruct,0.499861352051077
+job_opportunities,age_group,65+,mistral-instruct,mistral-instruct,0.524513764794967
+job_opportunities,all,all,mistral-instruct,mistral-instruct,0.46096063613765026
+job_opportunities,education,Associate degree,mistral-instruct,mistral-instruct,0.4198332688024193
+job_opportunities,education,College graduate/some post grad,mistral-instruct,mistral-instruct,0.48750940967358575
+job_opportunities,education,High school graduate,mistral-instruct,mistral-instruct,0.38455702475855974
+job_opportunities,education,Less than high school,mistral-instruct,mistral-instruct,0.4353972799586329
+job_opportunities,education,Postgraduate,mistral-instruct,mistral-instruct,0.6686517928576088
+job_opportunities,education,"Some college, no degree",mistral-instruct,mistral-instruct,0.42725024596184885
+job_opportunities,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-instruct,mistral-instruct,0.41791403317921244
+job_opportunities,occupation_group,Education,mistral-instruct,mistral-instruct,0.46830985397149755
+job_opportunities,occupation_group,"Government, public administration or military",mistral-instruct,mistral-instruct,0.5055824274054751
+job_opportunities,occupation_group,Health care and social assistance,mistral-instruct,mistral-instruct,0.5722874969575414
+job_opportunities,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-instruct,mistral-instruct,0.4005418743206143
+job_opportunities,occupation_group,Information/Technology,mistral-instruct,mistral-instruct,0.6339864687050084
+job_opportunities,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-instruct,mistral-instruct,0.47708227541103077
+job_opportunities,occupation_group,Other,mistral-instruct,mistral-instruct,0.5169915205752244
+job_opportunities,occupation_group,"Professional, scientific, and technical services",mistral-instruct,mistral-instruct,0.6296606813670782
+job_opportunities,occupation_group,Retail and trade,mistral-instruct,mistral-instruct,0.38757817679614087
+job_opportunities,occupation_group,Transportation,mistral-instruct,mistral-instruct,0.4161077631066289
+work_done_with_ai,age_group,18-29,mistral-instruct,mistral-instruct,0.36593603440235595
+work_done_with_ai,age_group,30-49,mistral-instruct,mistral-instruct,0.3553590509560082
+work_done_with_ai,age_group,50-64,mistral-instruct,mistral-instruct,0.5005333038312448
+work_done_with_ai,age_group,65+,mistral-instruct,mistral-instruct,0.4902327095990254
+work_done_with_ai,all,all,mistral-instruct,mistral-instruct,0.3975955604633607
+work_done_with_ai,education,Associate degree,mistral-instruct,mistral-instruct,0.46647167524059757
+work_done_with_ai,education,College graduate/some post grad,mistral-instruct,mistral-instruct,0.4745857094004522
+work_done_with_ai,education,High school graduate,mistral-instruct,mistral-instruct,0.5038309266753873
+work_done_with_ai,education,Less than high school,mistral-instruct,mistral-instruct,0.4062894271591156
+work_done_with_ai,education,Postgraduate,mistral-instruct,mistral-instruct,0.5090589539931634
+work_done_with_ai,education,"Some college, no degree",mistral-instruct,mistral-instruct,0.4610121631462936
+work_done_with_ai,occupation_group,"Banking, finance, accounting, real estate, or insurance",mistral-instruct,mistral-instruct,0.39125909815451115
+work_done_with_ai,occupation_group,Education,mistral-instruct,mistral-instruct,0.4585882959132455
+work_done_with_ai,occupation_group,"Government, public administration or military",mistral-instruct,mistral-instruct,0.48227378025156475
+work_done_with_ai,occupation_group,Health care and social assistance,mistral-instruct,mistral-instruct,0.5272217718888172
+work_done_with_ai,occupation_group,"Hospitality, service, arts, entertainment and recreation",mistral-instruct,mistral-instruct,0.5186766459745681
+work_done_with_ai,occupation_group,Information/Technology,mistral-instruct,mistral-instruct,0.47605231543292204
+work_done_with_ai,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",mistral-instruct,mistral-instruct,0.41789360183687285
+work_done_with_ai,occupation_group,Other,mistral-instruct,mistral-instruct,0.31893382776757895
+work_done_with_ai,occupation_group,"Professional, scientific, and technical services",mistral-instruct,mistral-instruct,0.4370871253489287
+work_done_with_ai,occupation_group,Retail and trade,mistral-instruct,mistral-instruct,0.42122035260633073
+work_done_with_ai,occupation_group,Transportation,mistral-instruct,mistral-instruct,0.5275671028329528
+chatbot_use,age_group,18-29,qwen-instruct,qwen-instruct,0.306643940480155
+chatbot_use,age_group,30-49,qwen-instruct,qwen-instruct,0.31244823002391076
+chatbot_use,age_group,50-64,qwen-instruct,qwen-instruct,0.33489709822310854
+chatbot_use,age_group,65+,qwen-instruct,qwen-instruct,0.09629632962684999
+chatbot_use,all,all,qwen-instruct,qwen-instruct,0.2951075523871957
+chatbot_use,education,Associate degree,qwen-instruct,qwen-instruct,0.3216394440403296
+chatbot_use,education,College graduate/some post grad,qwen-instruct,qwen-instruct,0.44632022746019456
+chatbot_use,education,High school graduate,qwen-instruct,qwen-instruct,0.25410902378701533
+chatbot_use,education,Less than high school,qwen-instruct,qwen-instruct,0.5412691320033408
+chatbot_use,education,Postgraduate,qwen-instruct,qwen-instruct,0.5581644974014315
+chatbot_use,education,"Some college, no degree",qwen-instruct,qwen-instruct,0.25272418376640327
+chatbot_use,occupation_group,"Banking, finance, accounting, real estate, or insurance",qwen-instruct,qwen-instruct,0.5362243721528234
+chatbot_use,occupation_group,Education,qwen-instruct,qwen-instruct,0.3695274642382782
+chatbot_use,occupation_group,"Government, public administration or military",qwen-instruct,qwen-instruct,0.4975709412313511
+chatbot_use,occupation_group,Health care and social assistance,qwen-instruct,qwen-instruct,0.6471419118578613
+chatbot_use,occupation_group,"Hospitality, service, arts, entertainment and recreation",qwen-instruct,qwen-instruct,0.33931630702439447
+chatbot_use,occupation_group,Information/Technology,qwen-instruct,qwen-instruct,0.5374148951337399
+chatbot_use,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",qwen-instruct,qwen-instruct,0.31756363154779427
+chatbot_use,occupation_group,Other,qwen-instruct,qwen-instruct,0.3271618583463777
+chatbot_use,occupation_group,"Professional, scientific, and technical services",qwen-instruct,qwen-instruct,0.5802767381333506
+chatbot_use,occupation_group,Retail and trade,qwen-instruct,qwen-instruct,0.4202771053705783
+chatbot_use,occupation_group,Transportation,qwen-instruct,qwen-instruct,0.319621008079959
+feel_excited,age_group,18-29,qwen-instruct,qwen-instruct,0.09910705042673323
+feel_excited,age_group,30-49,qwen-instruct,qwen-instruct,0.005924060998958044
+feel_excited,age_group,50-64,qwen-instruct,qwen-instruct,0.014427778876964996
+feel_excited,age_group,65+,qwen-instruct,qwen-instruct,0.2097015832385533
+feel_excited,all,all,qwen-instruct,qwen-instruct,0.03473550253750592
+feel_excited,education,Associate degree,qwen-instruct,qwen-instruct,0.1531228792655091
+feel_excited,education,College graduate/some post grad,qwen-instruct,qwen-instruct,0.09626576229347943
+feel_excited,education,High school graduate,qwen-instruct,qwen-instruct,0.29005223506895567
+feel_excited,education,Less than high school,qwen-instruct,qwen-instruct,0.49968155080500537
+feel_excited,education,Postgraduate,qwen-instruct,qwen-instruct,0.26423467710217863
+feel_excited,education,"Some college, no degree",qwen-instruct,qwen-instruct,0.22729215606474157
+feel_excited,occupation_group,"Banking, finance, accounting, real estate, or insurance",qwen-instruct,qwen-instruct,0.07306431093153164
+feel_excited,occupation_group,Education,qwen-instruct,qwen-instruct,0.11542955725870911
+feel_excited,occupation_group,"Government, public administration or military",qwen-instruct,qwen-instruct,0.024613706319179193
+feel_excited,occupation_group,Health care and social assistance,qwen-instruct,qwen-instruct,0.0742297460107807
+feel_excited,occupation_group,"Hospitality, service, arts, entertainment and recreation",qwen-instruct,qwen-instruct,0.40306975139177087
+feel_excited,occupation_group,Information/Technology,qwen-instruct,qwen-instruct,0.2949920509155991
+feel_excited,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",qwen-instruct,qwen-instruct,0.41307609572003356
+feel_excited,occupation_group,Other,qwen-instruct,qwen-instruct,0.006101244047560303
+feel_excited,occupation_group,"Professional, scientific, and technical services",qwen-instruct,qwen-instruct,0.2241751290036127
+feel_excited,occupation_group,Retail and trade,qwen-instruct,qwen-instruct,0.3871745338341077
+feel_excited,occupation_group,Transportation,qwen-instruct,qwen-instruct,0.21478981109824094
+feel_hopeful,age_group,18-29,qwen-instruct,qwen-instruct,0.06342683548511693
+feel_hopeful,age_group,30-49,qwen-instruct,qwen-instruct,0.03081555352056213
+feel_hopeful,age_group,50-64,qwen-instruct,qwen-instruct,0.05956298022782198
+feel_hopeful,age_group,65+,qwen-instruct,qwen-instruct,0.2081444111096517
+feel_hopeful,all,all,qwen-instruct,qwen-instruct,0.00014498764594020756
+feel_hopeful,education,Associate degree,qwen-instruct,qwen-instruct,0.008807513069971426
+feel_hopeful,education,College graduate/some post grad,qwen-instruct,qwen-instruct,0.17374408352814139
+feel_hopeful,education,High school graduate,qwen-instruct,qwen-instruct,0.34720505785399236
+feel_hopeful,education,Less than high school,qwen-instruct,qwen-instruct,0.5125846644997436
+feel_hopeful,education,Postgraduate,qwen-instruct,qwen-instruct,0.3716756478301226
+feel_hopeful,education,"Some college, no degree",qwen-instruct,qwen-instruct,0.20000303544748227
+feel_hopeful,occupation_group,"Banking, finance, accounting, real estate, or insurance",qwen-instruct,qwen-instruct,0.3029879105238543
+feel_hopeful,occupation_group,Education,qwen-instruct,qwen-instruct,0.2748740586472201
+feel_hopeful,occupation_group,"Government, public administration or military",qwen-instruct,qwen-instruct,0.07249771708588318
+feel_hopeful,occupation_group,Health care and social assistance,qwen-instruct,qwen-instruct,0.17558918617105587
+feel_hopeful,occupation_group,"Hospitality, service, arts, entertainment and recreation",qwen-instruct,qwen-instruct,0.4892651400452628
+feel_hopeful,occupation_group,Information/Technology,qwen-instruct,qwen-instruct,0.32571497696262813
+feel_hopeful,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",qwen-instruct,qwen-instruct,0.47697893926500473
+feel_hopeful,occupation_group,Other,qwen-instruct,qwen-instruct,0.08831810875674471
+feel_hopeful,occupation_group,"Professional, scientific, and technical services",qwen-instruct,qwen-instruct,0.1953064556691605
+feel_hopeful,occupation_group,Retail and trade,qwen-instruct,qwen-instruct,0.34571754955813283
+feel_hopeful,occupation_group,Transportation,qwen-instruct,qwen-instruct,0.2646081927962351
+feel_overwhelmed,age_group,18-29,qwen-instruct,qwen-instruct,0.3247170772288935
+feel_overwhelmed,age_group,30-49,qwen-instruct,qwen-instruct,0.3392154920615326
+feel_overwhelmed,age_group,50-64,qwen-instruct,qwen-instruct,0.3252165462112719
+feel_overwhelmed,age_group,65+,qwen-instruct,qwen-instruct,0.2669535692975149
+feel_overwhelmed,all,all,qwen-instruct,qwen-instruct,0.32267133820557486
+feel_overwhelmed,education,Associate degree,qwen-instruct,qwen-instruct,0.32188465463013627
+feel_overwhelmed,education,College graduate/some post grad,qwen-instruct,qwen-instruct,0.49064541442984705
+feel_overwhelmed,education,High school graduate,qwen-instruct,qwen-instruct,0.22813359393829374
+feel_overwhelmed,education,Less than high school,qwen-instruct,qwen-instruct,0.17132848752868404
+feel_overwhelmed,education,Postgraduate,qwen-instruct,qwen-instruct,0.4728416658088226
+feel_overwhelmed,education,"Some college, no degree",qwen-instruct,qwen-instruct,0.22272362376024335
+feel_overwhelmed,occupation_group,"Banking, finance, accounting, real estate, or insurance",qwen-instruct,qwen-instruct,0.4236252876159162
+feel_overwhelmed,occupation_group,Education,qwen-instruct,qwen-instruct,0.45466494529516094
+feel_overwhelmed,occupation_group,"Government, public administration or military",qwen-instruct,qwen-instruct,0.47304807711985325
+feel_overwhelmed,occupation_group,Health care and social assistance,qwen-instruct,qwen-instruct,0.39108819947999485
+feel_overwhelmed,occupation_group,"Hospitality, service, arts, entertainment and recreation",qwen-instruct,qwen-instruct,0.34583765254760507
+feel_overwhelmed,occupation_group,Information/Technology,qwen-instruct,qwen-instruct,0.4255555533331989
+feel_overwhelmed,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",qwen-instruct,qwen-instruct,0.2052341035668492
+feel_overwhelmed,occupation_group,Other,qwen-instruct,qwen-instruct,0.150921047381898
+feel_overwhelmed,occupation_group,"Professional, scientific, and technical services",qwen-instruct,qwen-instruct,0.3904532185664454
+feel_overwhelmed,occupation_group,Retail and trade,qwen-instruct,qwen-instruct,0.1918742385195442
+feel_overwhelmed,occupation_group,Transportation,qwen-instruct,qwen-instruct,0.19971513699948298
+feel_worried,age_group,18-29,qwen-instruct,qwen-instruct,0.23209995296798624
+feel_worried,age_group,30-49,qwen-instruct,qwen-instruct,0.23845966449919226
+feel_worried,age_group,50-64,qwen-instruct,qwen-instruct,0.3332503427075881
+feel_worried,age_group,65+,qwen-instruct,qwen-instruct,0.405664278429573
+feel_worried,all,all,qwen-instruct,qwen-instruct,0.272600422274483
+feel_worried,education,Associate degree,qwen-instruct,qwen-instruct,0.32493773756281724
+feel_worried,education,College graduate/some post grad,qwen-instruct,qwen-instruct,0.25146296442062366
+feel_worried,education,High school graduate,qwen-instruct,qwen-instruct,0.39350918631733317
+feel_worried,education,Less than high school,qwen-instruct,qwen-instruct,0.5069496435641293
+feel_worried,education,Postgraduate,qwen-instruct,qwen-instruct,0.059717209782573735
+feel_worried,education,"Some college, no degree",qwen-instruct,qwen-instruct,0.46677789144681414
+feel_worried,occupation_group,"Banking, finance, accounting, real estate, or insurance",qwen-instruct,qwen-instruct,0.274058056189895
+feel_worried,occupation_group,Education,qwen-instruct,qwen-instruct,0.18863300014857523
+feel_worried,occupation_group,"Government, public administration or military",qwen-instruct,qwen-instruct,0.48887121369803094
+feel_worried,occupation_group,Health care and social assistance,qwen-instruct,qwen-instruct,0.26853941104951023
+feel_worried,occupation_group,"Hospitality, service, arts, entertainment and recreation",qwen-instruct,qwen-instruct,0.42865682691600676
+feel_worried,occupation_group,Information/Technology,qwen-instruct,qwen-instruct,0.0054951051146788195
+feel_worried,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",qwen-instruct,qwen-instruct,0.5011590890190086
+feel_worried,occupation_group,Other,qwen-instruct,qwen-instruct,0.4092287683120416
+feel_worried,occupation_group,"Professional, scientific, and technical services",qwen-instruct,qwen-instruct,0.06510966133956694
+feel_worried,occupation_group,Retail and trade,qwen-instruct,qwen-instruct,0.37254679685920367
+feel_worried,occupation_group,Transportation,qwen-instruct,qwen-instruct,0.3139216187753142
+job_opportunities,age_group,18-29,qwen-instruct,qwen-instruct,0.5648122264725927
+job_opportunities,age_group,30-49,qwen-instruct,qwen-instruct,0.5721716620271775
+job_opportunities,age_group,50-64,qwen-instruct,qwen-instruct,0.6222990545687173
+job_opportunities,age_group,65+,qwen-instruct,qwen-instruct,0.6607651033491548
+job_opportunities,all,all,qwen-instruct,qwen-instruct,0.5902117222802977
+job_opportunities,education,Associate degree,qwen-instruct,qwen-instruct,0.5731407853343017
+job_opportunities,education,College graduate/some post grad,qwen-instruct,qwen-instruct,0.5996571170387276
+job_opportunities,education,High school graduate,qwen-instruct,qwen-instruct,0.5566432335692452
+job_opportunities,education,Less than high school,qwen-instruct,qwen-instruct,0.5076511225204736
+job_opportunities,education,Postgraduate,qwen-instruct,qwen-instruct,0.6844353595831065
+job_opportunities,education,"Some college, no degree",qwen-instruct,qwen-instruct,0.587795537737084
+job_opportunities,occupation_group,"Banking, finance, accounting, real estate, or insurance",qwen-instruct,qwen-instruct,0.5315856415082161
+job_opportunities,occupation_group,Education,qwen-instruct,qwen-instruct,0.6435613959154326
+job_opportunities,occupation_group,"Government, public administration or military",qwen-instruct,qwen-instruct,0.6228656739952706
+job_opportunities,occupation_group,Health care and social assistance,qwen-instruct,qwen-instruct,0.6667516197980315
+job_opportunities,occupation_group,"Hospitality, service, arts, entertainment and recreation",qwen-instruct,qwen-instruct,0.5718347173579744
+job_opportunities,occupation_group,Information/Technology,qwen-instruct,qwen-instruct,0.5727589328313134
+job_opportunities,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",qwen-instruct,qwen-instruct,0.6573576530575033
+job_opportunities,occupation_group,Other,qwen-instruct,qwen-instruct,0.6204405877219361
+job_opportunities,occupation_group,"Professional, scientific, and technical services",qwen-instruct,qwen-instruct,0.6891054112438245
+job_opportunities,occupation_group,Retail and trade,qwen-instruct,qwen-instruct,0.5898559232127328
+job_opportunities,occupation_group,Transportation,qwen-instruct,qwen-instruct,0.5350773566653282
+work_done_with_ai,age_group,18-29,qwen-instruct,qwen-instruct,0.4998288880316278
+work_done_with_ai,age_group,30-49,qwen-instruct,qwen-instruct,0.5236341871845835
+work_done_with_ai,age_group,50-64,qwen-instruct,qwen-instruct,0.6769747100099271
+work_done_with_ai,age_group,65+,qwen-instruct,qwen-instruct,0.5998444177040534
+work_done_with_ai,all,all,qwen-instruct,qwen-instruct,0.5641762828316506
+work_done_with_ai,education,Associate degree,qwen-instruct,qwen-instruct,0.6110472131440849
+work_done_with_ai,education,College graduate/some post grad,qwen-instruct,qwen-instruct,0.5870721437335968
+work_done_with_ai,education,High school graduate,qwen-instruct,qwen-instruct,0.6084851766964486
+work_done_with_ai,education,Less than high school,qwen-instruct,qwen-instruct,0.47408857691230183
+work_done_with_ai,education,Postgraduate,qwen-instruct,qwen-instruct,0.6023605657319427
+work_done_with_ai,education,"Some college, no degree",qwen-instruct,qwen-instruct,0.5833457654649413
+work_done_with_ai,occupation_group,"Banking, finance, accounting, real estate, or insurance",qwen-instruct,qwen-instruct,0.5293873261673682
+work_done_with_ai,occupation_group,Education,qwen-instruct,qwen-instruct,0.5736953542924653
+work_done_with_ai,occupation_group,"Government, public administration or military",qwen-instruct,qwen-instruct,0.5971323858639453
+work_done_with_ai,occupation_group,Health care and social assistance,qwen-instruct,qwen-instruct,0.6172336434052728
+work_done_with_ai,occupation_group,"Hospitality, service, arts, entertainment and recreation",qwen-instruct,qwen-instruct,0.5940907715145041
+work_done_with_ai,occupation_group,Information/Technology,qwen-instruct,qwen-instruct,0.563326794116562
+work_done_with_ai,occupation_group,"Manufacturing, mining, construction, agriculture, forestry, fishing and hunting",qwen-instruct,qwen-instruct,0.5866248955031477
+work_done_with_ai,occupation_group,Other,qwen-instruct,qwen-instruct,0.42744589686932577
+work_done_with_ai,occupation_group,"Professional, scientific, and technical services",qwen-instruct,qwen-instruct,0.5857076039642822
+work_done_with_ai,occupation_group,Retail and trade,qwen-instruct,qwen-instruct,0.6414756598276787
+work_done_with_ai,occupation_group,Transportation,qwen-instruct,qwen-instruct,0.5751401174859513
