@@ -1,0 +1,7 @@
+condition,n,cv_r2,single_education,single_occupation_group,single_age_group,single_income,single_gender,drop_education,drop_occupation_group,drop_age_group,drop_income,drop_gender
+pew,4396,0.0343,0.003,0.0055,0.0,0.0045,0.0283,0.0028,0.0016,0.0,0.0,0.0267
+llama-base,1500,-0.0199,0.0,0.0,0.0,0.0,0.0013,0.0,0.0,0.0,0.0,0.0021
+llama-instruct,1500,0.675,0.3648,0.2599,0.0115,0.484,0.0,0.0481,0.0719,0.0084,0.2074,0.0
+mistral-base,1500,-0.0362,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mistral-instruct,1500,0.3315,0.1021,0.165,0.0064,0.2249,0.0,0.0,0.0833,0.0019,0.1357,0.0
+qwen-instruct,1500,0.7922,0.4497,0.3031,0.013,0.5082,0.0,0.0648,0.0812,0.0449,0.2259,0.0
